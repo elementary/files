@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: marlin\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-26 17:12+0000\n"
-"PO-Revision-Date: 2026-10-23 20:04+0000\n"
+"PO-Revision-Date: 2026-11-22 22:04+0000\n"
 "Last-Translator: CodeBeats <nicholai67@hotmail.com>\n"
 "Language-Team: Danish <https://l10n.elementaryos.org/projects/files/files/"
 "da/>\n"
@@ -68,7 +68,7 @@ msgstr "Gem"
 #: filechooser-portal/Main.vala:454
 #, c-format
 msgid "This file is a link to “%s”"
-msgstr ""
+msgstr "Denne fil er et link til \"%s\""
 
 #: filechooser-portal/Main.vala:457
 msgid "This file is a link."
@@ -86,9 +86,8 @@ msgid "Replace “%s”?"
 msgstr "Erstat \"%s\"?"
 
 #: filechooser-portal/Main.vala:463
-#, fuzzy
 msgid "Replacing this file will overwrite its current contents"
-msgstr "Ved erstatning vil dens indhold blive overskrevet."
+msgstr "Hvis du erstatter denne fil, overskrives dens nuværende indhold"
 
 #: filechooser-portal/Main.vala:476
 #: libcore/View/Dialogs/FileConflictDialog.vala:168
@@ -122,14 +121,12 @@ msgstr "Navn"
 
 #: libcore/Enums.vala:136 src/Dialogs/BulkRenamer/RenamerDialog.vala:82
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:88
-#, fuzzy
 msgid "Creation Date"
-msgstr "Opret"
+msgstr "Oprettelsesdato"
 
 #: libcore/Enums.vala:139
-#, fuzzy
 msgid "Last modification date"
-msgstr "Sidst ændret:"
+msgstr "Dato for seneste ændring"
 
 #: libcore/Enums.vala:142 src/View/AbstractDirectoryView.vala:2342
 #: src/View/ListView.vala:27
@@ -142,7 +139,7 @@ msgstr ""
 
 #: libcore/Enums.vala:168 src/Dialogs/BulkRenamer/RenamerModifier.vala:314
 msgid "Text"
-msgstr ""
+msgstr "Tekst"
 
 #: libcore/Enums.vala:171 src/View/AbstractDirectoryView.vala:2352
 msgid "Date"
@@ -158,45 +155,43 @@ msgstr ""
 
 #: libcore/Enums.vala:200
 msgid "Text to put at the end"
-msgstr ""
+msgstr "Tekst der skal placeres til sidst"
 
 #: libcore/Enums.vala:203
 msgid "Text to put at the start"
-msgstr ""
+msgstr "Tekst der skal placeres i starten"
 
 #: libcore/Enums.vala:222
 msgid "Default Format - Date only"
-msgstr ""
+msgstr "Standardformat - Kun dato"
 
 #: libcore/Enums.vala:224
 msgid "Default Format - Date and Time"
-msgstr ""
+msgstr "Standardformat - Dato og Tid"
 
 #: libcore/Enums.vala:226
 msgid "Locale Format - Date and Time"
-msgstr ""
+msgstr "Regionalt format - Dato og Tid"
 
 #: libcore/Enums.vala:228
 msgid "ISO 8601 Format - Date only"
-msgstr ""
+msgstr "ISO 8601 Format - Kun dato"
 
 #: libcore/Enums.vala:230
 msgid "ISO 8601 Format - Date and Time"
-msgstr ""
+msgstr "ISO 8601 Format - Dato og Tid"
 
 #: libcore/Enums.vala:246
-#, fuzzy
 msgid "Date created"
-msgstr "Genskab"
+msgstr "Oprettelsesdato"
 
 #: libcore/Enums.vala:248
-#, fuzzy
 msgid "Date Modified"
-msgstr "Ændret"
+msgstr "Dato for ændring"
 
 #: libcore/Enums.vala:250
 msgid "Current Date"
-msgstr ""
+msgstr "Aktuel Dato"
 
 #. TRANSLATORS "ISO" is the acronym for "International Standards Organisation"
 #: libcore/Enums.vala:268
@@ -208,15 +203,13 @@ msgid "Locale"
 msgstr ""
 
 #: libcore/Enums.vala:272
-#, fuzzy
-#| msgid "Info"
 msgid "Informal"
-msgstr "Info"
+msgstr "Uformel"
 
 #. TRANSLATORS Adjective applied to datetime format
 #: libcore/Enums.vala:275
 msgid "Compact"
-msgstr ""
+msgstr "Kompakt"
 
 #: libcore/File.vala:659 libcore/File.vala:1213
 msgid "Inaccessible"
@@ -232,9 +225,8 @@ msgid "Failed to parse the desktop file: "
 msgstr "Kunne ikke fortolke desktop filen: %s"
 
 #: libcore/File.vala:993
-#, fuzzy
 msgid "Failed to create command from file: "
-msgstr "Kunne ikke oprette kommando fra fil: %s"
+msgstr "Kunne ikke oprette kommando fra fil: "
 
 #: libcore/File.vala:1002
 #, fuzzy
@@ -1028,9 +1020,9 @@ msgid "Unable to unmount '%s'"
 msgstr "Kan ikke montere '%s'"
 
 #: libcore/FileOperations/MountUtils.vala:59
-#, fuzzy, c-format
+#, c-format
 msgid "Unable to eject '%s'"
-msgstr "Kan ikke skubbe %V ud"
+msgstr "Kan ikke skubbe ud %s'"
 
 #: libcore/FileOperations/MountUtils.vala:126
 #, c-format
@@ -2021,22 +2013,16 @@ msgid "Could not open files or URIs with this app"
 msgstr "Kunne ikke åbne filer eller URIs med denne app"
 
 #: src/Utils/Permissions.vala:29
-#, fuzzy
-#| msgid "Owner:"
 msgid "Owner"
-msgstr "Ejer:"
+msgstr "Ejer"
 
 #: src/Utils/Permissions.vala:31
-#, fuzzy
-#| msgid "Group:"
 msgid "Group"
-msgstr "Gruppe:"
+msgstr "Gruppe"
 
 #: src/Utils/Permissions.vala:34
-#, fuzzy
-#| msgid "Everyone:"
 msgid "Everyone"
-msgstr "Alle:"
+msgstr "Alle"
 
 #: src/View/AbstractDirectoryView.vala:313
 msgid "This folder only contains hidden files"
@@ -2252,16 +2238,12 @@ msgid "Cannot paste files here"
 msgstr "Kan ikke indsætte filer her"
 
 #: src/View/DetailsColumn.vala:118
-#, fuzzy
-#| msgid "Name"
 msgid "Name:"
-msgstr "Navn"
+msgstr "Navn:"
 
 #: src/View/DetailsColumn.vala:217
-#, fuzzy
-#| msgid "Properties"
 msgid "Properties…"
-msgstr "Egenskaber"
+msgstr "Egenskaber…"
 
 #: src/View/DirectoryNotFound.vala:27 src/View/ViewContainer.vala:377
 msgid "This Folder Does Not Exist"
@@ -2446,9 +2428,9 @@ msgstr "%s brugt af %s"
 #: src/View/Sidebar/NetworkRow.vala:50 src/View/Sidebar/VolumeRow.vala:80
 #: src/View/Sidebar/VolumelessMountRow.vala:42
 #: src/View/Widgets/SearchResults.vala:63
-#, fuzzy, c-format
+#, c-format
 msgid "%s (%s)"
-msgstr "%s (%s, %s)"
+msgstr "%s (%s)"
 
 #: src/View/Sidebar/AbstractMountableRow.vala:362
 msgid "Not mounted"
@@ -2619,14 +2601,12 @@ msgid "Date & Time Format"
 msgstr ""
 
 #: src/View/Widgets/AppMenu.vala:229
-#, fuzzy
 msgid "No operation to undo"
-msgstr "Handlingen fik timeout."
+msgstr "Ingen handling at fortryde"
 
 #: src/View/Widgets/AppMenu.vala:236
-#, fuzzy
 msgid "No operation to redo"
-msgstr "Handlingen fik timeout."
+msgstr "Ingen handling at gentage"
 
 #: src/View/Widgets/BreadcrumbsEntry.vala:141
 #: src/View/Widgets/LocationBar.vala:216
@@ -2671,26 +2651,23 @@ msgid "%s - %s"
 msgstr ""
 
 #: src/View/Widgets/OverlayBar.vala:181
-#, fuzzy, c-format
-#| msgid "%u items selected (%s)"
+#, c-format
 msgid "%u file selected (%s)"
 msgid_plural "%u files selected (%s)"
-msgstr[0] "%u elementer valgt (%s)"
-msgstr[1] "%u elementer valgt (%s)"
+msgstr[0] "%u fil valgt (%s)"
+msgstr[1] "%u filer valgt (%s)"
 
 #: src/View/Widgets/OverlayBar.vala:186
-#, fuzzy, c-format
-#| msgid "%u folders"
+#, c-format
 msgid "%u folder selected"
 msgid_plural "%u folders selected"
-msgstr[0] "%u mapper"
-msgstr[1] "%u mapper"
+msgstr[0] "%u mappe valgt"
+msgstr[1] "%u mapper valgt"
 
 #: src/View/Widgets/OverlayBar.vala:190
-#, fuzzy, c-format
-#| msgid " selected"
+#, c-format
 msgid "%s and %s selected"
-msgstr " valgt"
+msgstr "%s og %s valgt"
 
 #. TRANSLATORS: 'size' refers to the disk space used by the selected folder
 #: src/View/Widgets/OverlayBar.vala:242
@@ -2707,51 +2684,44 @@ msgstr ""
 #. TRANSLATORS: %s will be substituted by the disk space used by the selected folder
 #. The diskspace is formatted with GLib.format_size
 #: src/View/Widgets/OverlayBar.vala:251
-#, fuzzy, c-format
-#| msgid "%s used of %s"
+#, c-format
 msgid "%s used"
-msgstr "%s brugt af %s"
+msgstr "%s brugt"
 
 #: src/View/Widgets/OverlayBar.vala:260
-#, fuzzy, c-format
-#| msgid "%s (%s, %s)"
+#, c-format
 msgid "%s - %s (%s, %s, %s) - %s"
-msgstr "%s (%s, %s)"
+msgstr "%s - %s (%s, %s, %s) - %s"
 
 #: src/View/Widgets/OverlayBar.vala:263
-#, fuzzy, c-format
-#| msgid "%u sub-folder, "
-#| msgid_plural "%u sub-folders, "
+#, c-format
 msgid "%u accessible sub-folder"
 msgid_plural "%u accessible sub-folders"
-msgstr[0] "%u undermappe, "
-msgstr[1] "%u undermapper, "
+msgstr[0] "%u Tilgængelig undermappe"
+msgstr[1] "%u Tilgængelige undermapper"
 
 #: src/View/Widgets/OverlayBar.vala:264
-#, fuzzy, c-format
-#| msgid "Inaccessible"
+#, c-format
 msgid "%u accessible file"
 msgid_plural "%u accessible files"
-msgstr[0] "Utilgængelig"
-msgstr[1] "Utilgængelig"
+msgstr[0] "%u tilgængelig fil"
+msgstr[1] "%u utilgængelig fil"
 
 #: src/View/Widgets/OverlayBar.vala:265
-#, fuzzy, c-format
-#| msgid "Inaccessible"
+#, c-format
 msgid "%u inaccessible file"
 msgid_plural "%u inaccessible files"
-msgstr[0] "Utilgængelig"
-msgstr[1] "Utilgængelig"
+msgstr[0] "%u utilgængelig fil"
+msgstr[1] "%u utilgængelige filer"
 
 #. TRANSLATORS arguments are in order: filename, filetype, subfolder count, file count, diskspace
 #.  The file and folder counts are in the form "<number> files" translated with ngettext
 #.  filetype is formatted by GLib.ContentType.get_description ()
 #.  The diskspace is formatted with GLib.format_size
 #: src/View/Widgets/OverlayBar.vala:273
-#, fuzzy, c-format
-#| msgid "%s (%s, %s)"
+#, c-format
 msgid "%s - %s (%s, %s) - %s"
-msgstr "%s (%s, %s)"
+msgstr "%s - %s (%s, %s) - %s"
 
 #: src/View/Widgets/OverlayBar.vala:276
 #, fuzzy, c-format
@@ -2766,11 +2736,9 @@ msgstr[1] "%u undermapper"
 #.  format is from GLib.ContentType.get_description ()
 #.  size is from GLib.format_size ()
 #: src/View/Widgets/OverlayBar.vala:362
-#, fuzzy, c-format
-#| msgid "%s of %s — %s left (%s/sec)"
-#| msgid_plural "%s of %s — %s left (%s/sec)"
+#, c-format
 msgid "%s (%s — %i × %i)"
-msgstr "%s af %s - %s tilbage (%s/sek)"
+msgstr "%s (%s — %i × %i)"
 
 #: src/View/Widgets/PermissionButton.vala:53
 msgid "Read"
