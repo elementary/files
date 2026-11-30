@@ -2,32 +2,42 @@ msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-26 17:12+0000\n"
+"PO-Revision-Date: 2026-12-01 09:04+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/files/extra/"
+"hy/>\n"
+"Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: data/io.elementary.files.desktop.in.in:5 data/files.metainfo.xml.in.in:10
 msgid "Files"
-msgstr ""
+msgstr "Files"
 
 #: data/io.elementary.files.desktop.in.in:6
 msgid "Browse your files"
-msgstr ""
+msgstr "Դիտեք Ձեր ֆայլերը"
 
 #: data/io.elementary.files.desktop.in.in:8
 msgid "folder;manager;explore;disk;filesystem;"
 msgstr ""
+"պանակ;կառավարիչ;դիտել;սկավառակ;ֆայլային "
+"համակարգ;folder;manager;explore;disk;filesystem;"
 
 #: data/io.elementary.files.desktop.in.in:24
 msgid "New Window"
-msgstr ""
+msgstr "Նոր պատուհան"
 
 #: data/io.elementary.files.desktop.in.in:29
 msgid "New Window As Administrator"
-msgstr ""
+msgstr "Նոր պատուհան որպես ադմինիստրատոր"
 
 #: data/files.metainfo.xml.in.in:11
 msgid "Browse and manage files and folders"
-msgstr ""
+msgstr "Դիտեք և կառավարեք ֆայլերն ու պանակները"
 
 #: data/files.metainfo.xml.in.in:13
 msgid ""
@@ -36,40 +46,51 @@ msgid ""
 "right away. Access all your files, whether locally, on an external device or "
 "remotely using FTP, SFTP, AFP, Webdav, or Windows share."
 msgstr ""
+"Հեշտությամբ պատճենեք, տեղափոխեք և վերանվանեք Ձեր ֆայլերը կամ օգտագործեք "
+"պանակներ՝ կարգուկանոն պահպանելու համար։ Անկախ նրանից՝ նախընտրում եք ֆայլերը "
+"ցուցակով, ցանցով, թե սյունակներով, միշտ կարող եք արագ գտնել դրանք։ "
+"Հասանելիություն ունեցեք Ձեր բոլոր ֆայլերին՝ տեղային, արտաքին սարքում կամ "
+"հեռակա՝ FTP, SFTP, AFP, WebDAV կամ Windows-ի ընդհանուր պանակի միջոցով։"
 
 #: data/files.metainfo.xml.in.in:18
 msgid "Quick access to settings like zoom levels and hidden files"
 msgstr ""
+"Արագ հասանելիություն այնպիսի կարգավորումներին, ինչպիսիք են խոշորացման "
+"մակարդակներն և թաքնված ֆայլերը"
 
 #: data/files.metainfo.xml.in.in:22
 msgid "See more metadata at a glance in List view"
-msgstr ""
+msgstr "Ցուցակի տեսքում մեկ հայացքով տեսեք ավելի շատ մետատվյալներ"
 
 #: data/files.metainfo.xml.in.in:26
 msgid "Browse complex trees faster with Column view"
-msgstr ""
+msgstr "Սյունակների տեսքում ավելի արագ դիտեք բարդ կառուցվածքները"
 
 #: data/files.metainfo.xml.in.in:59
 msgid "elementary, Inc."
-msgstr ""
+msgstr "elementary, Inc."
 
 #: data/files.metainfo.xml.in.in:67 data/files.metainfo.xml.in.in:85
 #: data/files.metainfo.xml.in.in:122 data/files.metainfo.xml.in.in:142
 #: data/files.metainfo.xml.in.in:344
 msgid "Improvements:"
-msgstr ""
+msgstr "Բարելավումներ՝"
 
 #: data/files.metainfo.xml.in.in:69
 msgid ""
 "Displays an informative dialog on attempting to unmount a device still in "
 "use instead of crashing"
 msgstr ""
+"Դեռ օգտագործվող սարքն անջատել փորձելիս խափանումը փոխարինվել է տեղեկատվական "
+"երկխոսության պատուհանով"
 
 #: data/files.metainfo.xml.in.in:70
 msgid ""
 "Shows a realistic progress rate when copy or moving data to a slow device "
 "instead of cache speed"
 msgstr ""
+"Դանդաղ սարք տվյալներ պատճենելիս կամ տեղափոխելիս քեշի արագության փոխարեն "
+"սկսել է ցուցադրվել առաջընթացի իրական արագությունը"
 
 #: data/files.metainfo.xml.in.in:72 data/files.metainfo.xml.in.in:90
 #: data/files.metainfo.xml.in.in:113 data/files.metainfo.xml.in.in:126
@@ -81,7 +102,7 @@ msgstr ""
 #: data/files.metainfo.xml.in.in:316 data/files.metainfo.xml.in.in:328
 #: data/files.metainfo.xml.in.in:348
 msgid "Minor updates:"
-msgstr ""
+msgstr "Փոքր թարմացումներ՝"
 
 #: data/files.metainfo.xml.in.in:74 data/files.metainfo.xml.in.in:96
 #: data/files.metainfo.xml.in.in:116 data/files.metainfo.xml.in.in:129
@@ -93,147 +114,168 @@ msgstr ""
 #: data/files.metainfo.xml.in.in:318 data/files.metainfo.xml.in.in:330
 #: data/files.metainfo.xml.in.in:350
 msgid "Updated translations"
-msgstr ""
+msgstr "Թարմացված թարգմանություններ"
 
 #: data/files.metainfo.xml.in.in:87
 msgid ""
 "The presence of undisplayed hidden files is indicated when there are no "
 "visible files"
 msgstr ""
+"Ավելացվել է թաքնված ֆայլերի առկայության մասին նշում, երբ տեսանելի ֆայլեր չկան"
 
 #: data/files.metainfo.xml.in.in:88
 msgid ""
 "Undisplayed hidden files can temporarily be shown in an otherwise empty "
 "folder"
 msgstr ""
+"Ավելացվել է այլապես դատարկ պանակում թաքնված ֆայլերը ժամանակավորապես "
+"ցուցադրելու հնարավորություն"
 
 #: data/files.metainfo.xml.in.in:92
 msgid ""
 "The existing shortcut to focus the sidebar is changed to Ctrl + Alt + Left"
-msgstr ""
+msgstr "Կողագոտին կիզակետում դնելու դյուրանցումը փոխվել է Ctrl + Alt + Left-ի"
 
 #: data/files.metainfo.xml.in.in:93
 msgid ""
 "A corresponding shortcut to focus the document is added: Ctrl + Alt + Right"
 msgstr ""
+"Ավելացվել է փաստաթուղթը կիզակետում դնելու դյուրանցում՝ Ctrl + Alt + Right"
 
 #: data/files.metainfo.xml.in.in:94
 msgid ""
 "Shortcuts involving Left or Right arrow keys now change according whether "
 "the locale is RTL or LTR"
 msgstr ""
+"Ձախ կամ աջ սլաքի ստեղներով դյուրանցումները հարմարեցվել են լեզվի գրության "
+"ուղղությանը (RTL կամ LTR)"
 
 #: data/files.metainfo.xml.in.in:95
 msgid "Allow horizontal scrolling in ListView to ensure all columns visible"
 msgstr ""
+"Թույլատրվել է հորիզոնական ոլորումը ListView-ում, որպեսզի բոլոր սյունակները "
+"տեսանելի լինեն"
 
 #: data/files.metainfo.xml.in.in:115
 msgid "Fixed a regression causing a crash if there are too many templates"
-msgstr ""
+msgstr "Շտկվել է չափազանց շատ ձևանմուշների դեպքում խափանում առաջացնող ռեգրեսիան"
 
 #: data/files.metainfo.xml.in.in:124
 msgid "An option to show a preview pane in Column view is introduced"
-msgstr ""
+msgstr "Ներդրվել է սյունակների տեսքում նախադիտման վահանակ ցուցադրելու ընտրանք"
 
 #: data/files.metainfo.xml.in.in:128
 msgid ""
 "The list of search results now shows matches in the current folder first"
 msgstr ""
+"Որոնման արդյունքների ցանկում ընթացիկ պանակի համընկնումները տեղափոխվել են "
+"սկիզբ"
 
 #: data/files.metainfo.xml.in.in:144
 msgid "A compact date format is introduced"
-msgstr ""
+msgstr "Ներդրվել է ամսաթվի կոմպակտ ձևաչափ"
 
 #: data/files.metainfo.xml.in.in:148
 msgid "The file conflict dialog now shows a missing icon"
-msgstr ""
+msgstr "Շտկվել է ֆայլերի բախման երկխոսության պատուհանի բացակայող պատկերակը"
 
 #: data/files.metainfo.xml.in.in:149
 msgid "Flickering of the pathbar with some navigation methods is fixed"
-msgstr ""
+msgstr "Շտկվել է ուղու գոտու թարթումը նավիգացիայի որոշ եղանակների դեպքում"
 
 #: data/files.metainfo.xml.in.in:150
 msgid "The option to set a default app for folders is no longer offered"
-msgstr ""
+msgstr "Հեռացվել է պանակների համար լռելյայն հավելված սահմանելու ընտրանքը"
 
 #: data/files.metainfo.xml.in.in:151
 msgid "The scrollbar no longer overlays the modification date in List view"
 msgstr ""
+"Շտկվել է խնդիրը, երբ ցուցակի տեսքում ոլորման գոտին ծածկում էր փոփոխման "
+"ամսաթիվը"
 
 #: data/files.metainfo.xml.in.in:168
 msgid "Navigation within the Trash folder now works properly"
-msgstr ""
+msgstr "Շտկվել է նավիգացիան աղբարկղի պանակում"
 
 #: data/files.metainfo.xml.in.in:169
 msgid "The view now refreshes properly after permanent deletion of a folder"
-msgstr ""
+msgstr "Շտկվել է տեսքի թարմացումը պանակն ընդմիշտ ջնջելուց հետո"
 
 #: data/files.metainfo.xml.in.in:170
 msgid ""
 "The number of template items displayed in the context menu is now limited"
-msgstr ""
+msgstr "Սահմանափակվել է համատեքստային ցանկում ցուցադրվող ձևանմուշների քանակը"
 
 #: data/files.metainfo.xml.in.in:186
 msgid ""
 "The Properties Window now shows the exact date and time the file was last "
 "modified"
 msgstr ""
+"Հատկությունների պատուհանում ավելացվել են ֆայլի վերջին փոփոխման ճշգրիտ "
+"ամսաթիվն ու ժամը"
 
 #: data/files.metainfo.xml.in.in:224
 msgid "Further preparation for porting to Gtk4"
-msgstr ""
+msgstr "Կատարվել է Gtk4-ի վրա տեղափոխման հետագա նախապատրաստություն"
 
 #: data/files.metainfo.xml.in.in:255
 msgid "Redesign file permissions view"
-msgstr ""
+msgstr "Վերաձևավորվել է ֆայլի թույլտվությունների տեսքը"
 
 #: data/files.metainfo.xml.in.in:256
 msgid "Focus sidebar by pressing Ctrl + Left"
 msgstr ""
+"Ավելացվել է Ctrl + Left սեղմելով կողագոտին կիզակետում դնելու հնարավորություն"
 
 #: data/files.metainfo.xml.in.in:277
 msgid "Restoring tabs from last time is now optional"
-msgstr ""
+msgstr "Նախորդ անգամվա ներդիրների վերականգնումը դարձվել է ընտրովի"
 
 #: data/files.metainfo.xml.in.in:278
 msgid "Drag and select can no longer be done with secondary pointer button"
 msgstr ""
+"Վերացվել է ցուցիչի երկրորդական կոճակով քաշելով ընտրելու հնարավորությունը"
 
 #: data/files.metainfo.xml.in.in:295
 msgid "Discontinue support for dragging bookmark out of sidebar"
-msgstr ""
+msgstr "Դադարեցվել է էջանիշը կողագոտուց դուրս քաշելու աջակցությունը"
 
 #: data/files.metainfo.xml.in.in:296
 msgid "Fix unexpected scrolling after renaming a folder"
-msgstr ""
+msgstr "Շտկվել է պանակը վերանվանելուց հետո անսպասելի ոլորումը"
 
 #: data/files.metainfo.xml.in.in:297
 msgid ""
 "Fixes a crash when switching to viewing as grid under rare circumstances"
 msgstr ""
+"Շտկվել է հազվադեպ հանգամանքներում ցանցի տեսքի անցնելիս առաջացող խափանումը"
 
 #: data/files.metainfo.xml.in.in:298
 msgid "Ensure the selection persists after refreshing the view"
-msgstr ""
+msgstr "Ապահովվել է, որ տեսքը թարմացնելուց հետո ընտրությունը պահպանվի"
 
 #: data/files.metainfo.xml.in.in:299
 msgid "Fix Files failing to open if trying to restore a disconnected location"
 msgstr ""
+"Շտկվել է խնդիրը, երբ Files-ը չէր բացվում անջատված վայրը վերականգնել փորձելիս"
 
 #: data/files.metainfo.xml.in.in:300
 msgid "Fix the view continuing to show when a location is unmounted"
-msgstr ""
+msgstr "Շտկվել է խնդիրը, երբ վայրն անջատելիս տեսքը շարունակում էր ցուցադրվել"
 
 #: data/files.metainfo.xml.in.in:346
 msgid ""
 "New Tab Bar with improved animations, smoother drag-and-drop, and "
 "reorganized tab context menus"
 msgstr ""
+"Նոր ներդիրների գոտի՝ բարելավված անիմացիաներով, ավելի սահուն քաշել-գցելու "
+"գործառույթով և ներդիրների վերակազմավորված համատեքստային ցանկերով"
 
 #: data/io.elementary.files.policy.in.in:10
 msgid "Run Pantheon Files as Administrator"
-msgstr ""
+msgstr "Գործարկել Pantheon Files-ն որպես ադմինիստրատոր"
 
 #: data/io.elementary.files.policy.in.in:11
 msgid "Authentication is required to run Files as Administrator"
 msgstr ""
+"Files-ն որպես ադմինիստրատոր գործարկելու համար պահանջվում է նույնականացում"
