@@ -8,26 +8,27 @@ msgstr ""
 "Project-Id-Version: pantheon-files\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-26 17:12+0000\n"
-"PO-Revision-Date: 2015-12-21 13:43+0000\n"
-"Last-Translator: Daniel Fore <Unknown>\n"
-"Language-Team: Armenian <hy@li.org>\n"
+"PO-Revision-Date: 2026-12-01 09:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/files/files/"
+"hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-06-11 06:24+0000\n"
-"X-Generator: Launchpad (build 18402)\n"
 
 #: filechooser-portal/FileChooserDialog.vala:89 src/View/Window.vala:206
 #: src/View/Window.vala:209
 msgid "Previous"
-msgstr ""
+msgstr "Նախորդը"
 
 #: filechooser-portal/FileChooserDialog.vala:95 src/View/Window.vala:207
 #: src/View/Window.vala:210
 msgid "Next"
-msgstr ""
+msgstr "Հաջորդը"
 
 #: filechooser-portal/FileChooserDialog.vala:112 libcore/DndHandler.vala:108
 #: libcore/View/Dialogs/ConnectServerDialog.vala:206
@@ -36,227 +37,227 @@ msgstr ""
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:331
 #: src/View/Widgets/ProgressInfoWidget.vala:63
 msgid "Cancel"
-msgstr "Հրաժարվել"
+msgstr "Չեղարկել"
 
 #: filechooser-portal/FileChooserDialog.vala:126
 #: filechooser-portal/FileChooserDialog.vala:132
 msgid "Open Files as Read Only"
-msgstr ""
+msgstr "Բացել ֆայլերը միայն կարդալու համար"
 
 #: filechooser-portal/FileChooserDialog.vala:126
 #: filechooser-portal/FileChooserDialog.vala:132
 msgid "Open File as Read Only"
-msgstr ""
+msgstr "Բացել ֆայլը միայն կարդալու համար"
 
 #: filechooser-portal/FileChooserDialog.vala:378
 msgid "Enter new filename"
-msgstr ""
+msgstr "Մուտքագրեք ֆայլի նոր անունը"
 
 #: filechooser-portal/Main.vala:107
 msgid "Select"
-msgstr ""
+msgstr "Ընտրել"
 
 #: filechooser-portal/Main.vala:107 src/View/Sidebar/BookmarkRow.vala:313
 msgid "Open"
-msgstr ""
+msgstr "Բացել"
 
 #: filechooser-portal/Main.vala:222 filechooser-portal/Main.vala:379
 msgid "Save"
-msgstr ""
+msgstr "Պահպանել"
 
 #: filechooser-portal/Main.vala:454
 #, c-format
 msgid "This file is a link to “%s”"
-msgstr ""
+msgstr "Այս ֆայլը հղում է դեպի «%s»"
 
 #: filechooser-portal/Main.vala:457
 msgid "This file is a link."
-msgstr ""
+msgstr "Այս ֆայլը հղում է։"
 
 #: filechooser-portal/Main.vala:460
 msgid ""
 "Replacing a link will overwrite the target's contents. The link will remain"
-msgstr ""
+msgstr "Հղումը փոխարինելիս թիրախի բովանդակությունը կվերագրվի։ Հղումը կմնա"
 
 #: filechooser-portal/Main.vala:462
 #, c-format
 msgid "Replace “%s”?"
-msgstr ""
+msgstr "Փոխարինե՞լ «%s»-ը։"
 
 #: filechooser-portal/Main.vala:463
 msgid "Replacing this file will overwrite its current contents"
-msgstr ""
+msgstr "Այս ֆայլը փոխարինելիս դրա ընթացիկ բովանդակությունը կվերագրվի"
 
 #: filechooser-portal/Main.vala:476
 #: libcore/View/Dialogs/FileConflictDialog.vala:168
 msgid "Replace"
-msgstr ""
+msgstr "Փոխարինել"
 
 #: libcore/Directory.vala:752
 msgid "Server did not respond within time limit"
-msgstr ""
+msgstr "Սերվերը սահմանված ժամանակում չպատասխանեց"
 
 #: libcore/DndHandler.vala:51
 #, c-format
 msgid "Failed to execute \"%s\""
-msgstr ""
+msgstr "Չհաջողվեց գործարկել «%s»-ը"
 
 #: libcore/DndHandler.vala:103
 msgid "Move Here"
-msgstr ""
+msgstr "Տեղափոխել այստեղ"
 
 #: libcore/DndHandler.vala:104
 msgid "Copy Here"
-msgstr ""
+msgstr "Պատճենել այստեղ"
 
 #: libcore/DndHandler.vala:105
 msgid "Link Here"
-msgstr ""
+msgstr "Ստեղծել հղում այստեղ"
 
 #: libcore/Enums.vala:133 src/View/AbstractDirectoryView.vala:2337
 msgid "Name"
-msgstr ""
+msgstr "Անուն"
 
 #: libcore/Enums.vala:136 src/Dialogs/BulkRenamer/RenamerDialog.vala:82
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:88
 msgid "Creation Date"
-msgstr ""
+msgstr "Ստեղծման ամսաթիվ"
 
 #: libcore/Enums.vala:139
 msgid "Last modification date"
-msgstr ""
+msgstr "Վերջին փոփոխման ամսաթիվ"
 
 #: libcore/Enums.vala:142 src/View/AbstractDirectoryView.vala:2342
 #: src/View/ListView.vala:27
 msgid "Size"
-msgstr "Չափս"
+msgstr "Չափ"
 
 #: libcore/Enums.vala:165
 msgid "Number sequence"
-msgstr ""
+msgstr "Թվային հաջորդականություն"
 
 #: libcore/Enums.vala:168 src/Dialogs/BulkRenamer/RenamerModifier.vala:314
 msgid "Text"
-msgstr ""
+msgstr "Տեքստ"
 
 #: libcore/Enums.vala:171 src/View/AbstractDirectoryView.vala:2352
 msgid "Date"
-msgstr ""
+msgstr "Ամսաթիվ"
 
 #: libcore/Enums.vala:187
 msgid "Suffix"
-msgstr ""
+msgstr "Վերջածանց"
 
 #: libcore/Enums.vala:190
 msgid "Prefix"
-msgstr ""
+msgstr "Նախածանց"
 
 #: libcore/Enums.vala:200
 msgid "Text to put at the end"
-msgstr ""
+msgstr "Վերջում ավելացվող տեքստ"
 
 #: libcore/Enums.vala:203
 msgid "Text to put at the start"
-msgstr ""
+msgstr "Սկզբում ավելացվող տեքստ"
 
 #: libcore/Enums.vala:222
 msgid "Default Format - Date only"
-msgstr ""
+msgstr "Լռելյայն ձևաչափ - միայն ամսաթիվ"
 
 #: libcore/Enums.vala:224
 msgid "Default Format - Date and Time"
-msgstr ""
+msgstr "Լռելյայն ձևաչափ - ամսաթիվ և ժամ"
 
 #: libcore/Enums.vala:226
 msgid "Locale Format - Date and Time"
-msgstr ""
+msgstr "Տեղային ձևաչափ - ամսաթիվ և ժամ"
 
 #: libcore/Enums.vala:228
 msgid "ISO 8601 Format - Date only"
-msgstr ""
+msgstr "ISO 8601 ձևաչափ - միայն ամսաթիվ"
 
 #: libcore/Enums.vala:230
 msgid "ISO 8601 Format - Date and Time"
-msgstr ""
+msgstr "ISO 8601 ձևաչափ - ամսաթիվ և ժամ"
 
 #: libcore/Enums.vala:246
 msgid "Date created"
-msgstr ""
+msgstr "Ստեղծման ամսաթիվ"
 
 #: libcore/Enums.vala:248
 msgid "Date Modified"
-msgstr ""
+msgstr "Փոփոխման ամսաթիվ"
 
 #: libcore/Enums.vala:250
 msgid "Current Date"
-msgstr ""
+msgstr "Ընթացիկ ամսաթիվ"
 
 #. TRANSLATORS "ISO" is the acronym for "International Standards Organisation"
 #: libcore/Enums.vala:268
 msgid "ISO"
-msgstr ""
+msgstr "ISO"
 
 #: libcore/Enums.vala:270
 msgid "Locale"
-msgstr ""
+msgstr "Տեղային"
 
 #: libcore/Enums.vala:272
 msgid "Informal"
-msgstr ""
+msgstr "Ոչ պաշտոնական"
 
 #. TRANSLATORS Adjective applied to datetime format
 #: libcore/Enums.vala:275
 msgid "Compact"
-msgstr ""
+msgstr "Կոմպակտ"
 
 #: libcore/File.vala:659 libcore/File.vala:1213
 msgid "Inaccessible"
-msgstr ""
+msgstr "Անհասանելի"
 
 #: libcore/File.vala:977
 msgid "Failed to parse the desktop file"
-msgstr ""
+msgstr "Չհաջողվեց վերլուծել աշխատասեղանի ֆայլը"
 
 #: libcore/File.vala:981
 msgid "Failed to parse the desktop file: "
-msgstr ""
+msgstr "Չհաջողվեց վերլուծել աշխատասեղանի ֆայլը՝ "
 
 #: libcore/File.vala:993
 msgid "Failed to create command from file: "
-msgstr ""
+msgstr "Չհաջողվեց ֆայլից հրաման ստեղծել՝ "
 
 #: libcore/File.vala:1002
 msgid "Unable to Launch Desktop File: "
-msgstr ""
+msgstr "Չհաջողվեց գործարկել աշխատասեղանի ֆայլը՝ "
 
 #: libcore/File.vala:1206
 msgid "Empty"
-msgstr ""
+msgstr "Դատարկ"
 
 #: libcore/File.vala:1208
 #, c-format
 msgid "%'d item"
 msgid_plural "%'d items"
-msgstr[0] ""
+msgstr[0] "%'d տարր"
 
 #: libcore/File.vala:1252
 #, c-format
 msgid "link to %s"
-msgstr ""
+msgstr "հղում դեպի %s"
 
 #: libcore/FileUtils.vala:80
 #, c-format
 msgid "Could not determine original location of \"%s\""
-msgstr ""
+msgstr "Չհաջողվեց որոշել «%s»-ի սկզբնական վայրը"
 
 #: libcore/FileUtils.vala:83
 msgid "The item cannot be restored from trash"
-msgstr ""
+msgstr "Տարրը հնարավոր չէ վերականգնել աղբարկղից"
 
 #: libcore/FileUtils.vala:184
 #, c-format
 msgid "The original folder %s no longer exists"
-msgstr ""
+msgstr "Սկզբնական %s պանակն այլևս գոյություն չունի"
 
 #: libcore/FileUtils.vala:185
 msgid ""
@@ -264,99 +265,101 @@ msgid ""
 "will be restored to it. Otherwise, files that were in this folder will not "
 "be restored."
 msgstr ""
+"Պանակը կարող է վերստեղծվել, և այնտեղ նախկինում գտնվող ընտրված ֆայլերը "
+"կվերականգնվեն։ Հակառակ դեպքում այդ պանակում եղած ֆայլերը չեն վերականգնվի։"
 
 #: libcore/FileUtils.vala:189
 msgid "Ignore"
-msgstr ""
+msgstr "Անտեսել"
 
 #: libcore/FileUtils.vala:190
 msgid "Recreate"
-msgstr ""
+msgstr "Վերստեղծել"
 
 #: libcore/FileUtils.vala:201
 #, c-format
 msgid "Could not recreate folder %s. Will ignore all files in this folder"
-msgstr ""
+msgstr "Չհաջողվեց վերստեղծել %s պանակը։ Այս պանակի բոլոր ֆայլերը կանտեսվեն"
 
 #: libcore/FileUtils.vala:593
 #, c-format
 msgid "Could not rename to '%s'"
-msgstr ""
+msgstr "Չհաջողվեց վերանվանել «%s» անունով"
 
 #. TRANSLATORS '%s' is a placeholder for the time. It may be moved but not changed.
 #: libcore/FileUtils.vala:706
 #, c-format
 msgid "Today at %s"
-msgstr ""
+msgstr "Այսօր, ժամը %s"
 
 #. TRANSLATORS '%s' is a placeholder for the time. It may be moved but not changed.
 #: libcore/FileUtils.vala:714
-#, fuzzy, c-format
+#, c-format
 msgid "Yesterday at %s"
-msgstr "Երեկ %-I:%M %p -ին"
+msgstr "Երեկ, ժամը %s"
 
 #. TRANSLATORS '%%A' is a placeholder for the day name, '%s' is a placeholder for the time. These may be moved and reordered but not changed.
 #: libcore/FileUtils.vala:722
 #, c-format
 msgid "%%A at %s"
-msgstr ""
+msgstr "%%A, ժամը %s"
 
 #: libcore/FileUtils.vala:947
 #, c-format
 msgid "%'d second"
 msgid_plural "%'d seconds"
-msgstr[0] ""
+msgstr[0] "%'d վայրկյան"
 
 #: libcore/FileUtils.vala:951 libcore/FileUtils.vala:959
 #, c-format
 msgid "%'d minute"
 msgid_plural "%'d minutes"
-msgstr[0] ""
+msgstr[0] "%'d րոպե"
 
 #. TRANSLATORS The %s will be translated into "x hours, y minutes"
 #. TRANSLATORS: folders, files
 #: libcore/FileUtils.vala:958 src/Dialogs/PropertiesWindow.vala:1270
 #, c-format
 msgid "%s, %s"
-msgstr ""
+msgstr "%s, %s"
 
 #: libcore/FileUtils.vala:958
 #, c-format
 msgid "%'d hour"
 msgid_plural "%'d hours"
-msgstr[0] ""
+msgstr[0] "%'d ժամ"
 
 #: libcore/FileUtils.vala:962
 #, c-format
 msgid "approximately %'d hour"
 msgid_plural "approximately %'d hours"
-msgstr[0] ""
+msgstr[0] "մոտ %'d ժամ"
 
 #. TRANSLATORS A noun to append to a filename to indicate that it is a duplicate of another file.
 #: libcore/FileUtils.vala:970
 msgid "copy"
-msgstr ""
+msgstr "պատճեն"
 
 #. TRANSLATORS A noun to append to a filename to indicate that it is a symbolic link to another file.
 #: libcore/FileUtils.vala:972
 msgid "link"
-msgstr ""
+msgstr "հղում"
 
 #. TRANSLATORS Punctuation used to prefix "copy" or "link" and acting as an opening parenthesis. Must not occur in translated "copy" or "link", or in file extensions.
 #: libcore/FileUtils.vala:974
 msgid "("
-msgstr ""
+msgstr "("
 
 #. TRANSLATORS Punctuation used as a suffix to "copy" or "link" and acting as a closing parenthesis. Must not occur in translated "copy" or "link", or in file extensions.
 #: libcore/FileUtils.vala:976
 msgid ")"
-msgstr ""
+msgstr ")"
 
 #: libcore/marlin-file-operations.c:111 libcore/marlin-file-operations.c:152
 #: libcore/marlin-file-operations.c:199 libcore/marlin-file-operations.c:283
 #: libcore/FileOperations/DeleteJob.vala:43
 msgid "Error while deleting."
-msgstr ""
+msgstr "Ջնջման ժամանակ սխալ առաջացավ։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -366,6 +369,8 @@ msgid ""
 "Files in the folder \"%s\" cannot be deleted because you do not have "
 "permissions to see them."
 msgstr ""
+"«%s» պանակի ֆայլերը հնարավոր չէ ջնջել, քանի որ դրանք տեսնելու թույլտվություն "
+"չունեք։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -374,11 +379,11 @@ msgstr ""
 #, c-format
 msgid ""
 "There was an error getting information about the files in the folder \"%s\"."
-msgstr ""
+msgstr "«%s» պանակի ֆայլերի մասին տեղեկությունները ստանալիս սխալ առաջացավ։"
 
 #: libcore/marlin-file-operations.c:133 libcore/marlin-file-operations.c:1109
 msgid "_Skip files"
-msgstr ""
+msgstr "_Բաց թողնել ֆայլերը"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -388,6 +393,7 @@ msgid ""
 "The folder \"%s\" cannot be deleted because you do not have permissions to "
 "read it."
 msgstr ""
+"«%s» պանակը հնարավոր չէ ջնջել, քանի որ այն կարդալու թույլտվություն չունեք։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -395,81 +401,93 @@ msgstr ""
 #: libcore/FileOperations/CommonJob.vala:306
 #, c-format
 msgid "There was an error reading the folder \"%s\"."
-msgstr ""
+msgstr "«%s» պանակը կարդալիս սխալ առաջացավ։"
 
 #. TRANSLATORS: %s is a placeholder for the basename of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:202
 #, c-format
 msgid "Could not remove the folder %s."
-msgstr ""
+msgstr "Չհաջողվեց հեռացնել %s պանակը։"
 
 #. TRANSLATORS: %s is a placeholder for the basename of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:286
 #, c-format
 msgid "There was an error deleting %s."
-msgstr ""
+msgstr "%s-ը ջնջելիս սխալ առաջացավ։"
 
 #: libcore/marlin-file-operations.c:450 libcore/marlin-file-operations.c:453
 #: libcore/marlin-file-operations.c:456
 msgid "Cannot move file to trash or delete it"
-msgstr ""
+msgstr "Ֆայլը հնարավոր չէ տեղափոխել աղբարկղ կամ ջնջել"
 
 #: libcore/marlin-file-operations.c:451
 msgid "It is not permitted to trash or delete files on a read only filesystem."
 msgstr ""
+"Միայն կարդալու ֆայլային համակարգում չի թույլատրվում ֆայլերը ջնջել կամ "
+"տեղափոխել աղբարկղ։"
 
 #: libcore/marlin-file-operations.c:454
 msgid ""
 "It is not permitted to trash or delete files inside folders for which you do "
 "not have write privileges."
 msgstr ""
+"Չի թույլատրվում ջնջել կամ աղբարկղ տեղափոխել այն պանակների ֆայլերը, որոնցում "
+"գրելու թույլտվություն չունեք։"
 
 #: libcore/marlin-file-operations.c:457
 msgid ""
 "It is not permitted to trash or delete folders for which you do not have "
 "write privileges."
 msgstr ""
+"Չի թույլատրվում ջնջել կամ աղբարկղ տեղափոխել այն պանակները, որոնցում գրելու "
+"թույլտվություն չունեք։"
 
 #: libcore/marlin-file-operations.c:459
 msgid "Cannot move file to trash. Try to delete it immediately?"
-msgstr ""
+msgstr "Ֆայլը հնարավոր չէ տեղափոխել աղբարկղ։ Փորձե՞լ անմիջապես ջնջել այն։"
 
 #: libcore/marlin-file-operations.c:460
 msgid ""
 "This file could not be moved to trash. See details below for further "
 "information."
 msgstr ""
+"Այս ֆայլը չհաջողվեց տեղափոխել աղբարկղ։ Լրացուցիչ տեղեկությունների համար տես "
+"ստորև բերված մանրամասները։"
 
 #: libcore/marlin-file-operations.c:464
 msgid "Cannot move file to trash. Try to delete it?"
-msgstr ""
+msgstr "Ֆայլը հնարավոր չէ տեղափոխել աղբարկղ։ Փորձե՞լ ջնջել այն։"
 
 #: libcore/marlin-file-operations.c:465
 msgid ""
 "This file could not be moved to trash. You may not be able to delete it "
 "either."
 msgstr ""
+"Այս ֆայլը չհաջողվեց տեղափոխել աղբարկղ։ Հնարավոր է՝ այն ջնջել նույնպես "
+"չկարողանաք։"
 
 #: libcore/marlin-file-operations.c:471
 msgid ""
 "\n"
 " Deleting a file removes it permanently"
 msgstr ""
+"\n"
+" Ֆայլը ջնջելիս այն ընդմիշտ հեռացվում է"
 
 #: libcore/marlin-file-operations.c:639
 msgid "Trashing Files"
-msgstr ""
+msgstr "Ֆայլերի տեղափոխում աղբարկղ"
 
 #: libcore/marlin-file-operations.c:641
 msgid "Deleting Files"
-msgstr ""
+msgstr "Ֆայլերի ջնջում"
 
 #: libcore/marlin-file-operations.c:942 libcore/marlin-file-operations.c:1085
 #: libcore/marlin-file-operations.c:1138
 #: libcore/FileOperations/CommonJob.vala:76
 #: libcore/FileOperations/CopyMoveJob.vala:54
 msgid "Error while copying."
-msgstr ""
+msgstr "Պատճենման ժամանակ սխալ առաջացավ։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -479,18 +497,20 @@ msgid ""
 "The folder \"%s\" cannot be copied because you do not have permissions to "
 "create it in the destination."
 msgstr ""
+"«%s» պանակը հնարավոր չէ պատճենել, քանի որ նպատակակետում այն ստեղծելու "
+"թույլտվություն չունեք։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
 #: libcore/marlin-file-operations.c:954
 #, c-format
 msgid "There was an error creating the folder \"%s\"."
-msgstr ""
+msgstr "«%s» պանակը ստեղծելիս սխալ առաջացավ։"
 
 #: libcore/marlin-file-operations.c:1083 libcore/marlin-file-operations.c:1136
 #: libcore/FileOperations/CopyMoveJob.vala:52
 msgid "Error while moving."
-msgstr ""
+msgstr "Տեղափոխման ժամանակ սխալ առաջացավ։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -500,6 +520,8 @@ msgid ""
 "Files in the folder \"%s\" cannot be copied because you do not have "
 "permissions to see them."
 msgstr ""
+"«%s» պանակի ֆայլերը հնարավոր չէ պատճենել, քանի որ դրանք տեսնելու "
+"թույլտվություն չունեք։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -509,6 +531,7 @@ msgid ""
 "The folder \"%s\" cannot be copied because you do not have permissions to "
 "read it."
 msgstr ""
+"«%s» պանակը հնարավոր չէ պատճենել, քանի որ այն կարդալու թույլտվություն չունեք։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -518,11 +541,11 @@ msgstr ""
 #: libcore/marlin-file-operations.c:2373
 #, c-format
 msgid "Error while moving \"%s\"."
-msgstr ""
+msgstr "«%s»-ը տեղափոխելիս սխալ առաջացավ։"
 
 #: libcore/marlin-file-operations.c:1202
 msgid "Could not remove the source folder."
-msgstr ""
+msgstr "Չհաջողվեց հեռացնել սկզբնաղբյուր պանակը։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -530,316 +553,316 @@ msgstr ""
 #: libcore/marlin-file-operations.c:1872
 #, c-format
 msgid "Error while copying \"%s\"."
-msgstr ""
+msgstr "«%s»-ը պատճենելիս սխալ առաջացավ։"
 
 #. TRANSLATORS: %s is a placeholder for the full path of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:1297
 #, c-format
 msgid "Could not remove files from the already existing folder %s."
-msgstr ""
+msgstr "Չհաջողվեց հեռացնել ֆայլերն արդեն գոյություն ունեցող %s պանակից։"
 
 #. TRANSLATORS: %s is a placeholder for the full path of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:1349
 #, c-format
 msgid "Could not remove the already existing file %s."
-msgstr ""
+msgstr "Չհաջողվեց հեռացնել արդեն գոյություն ունեցող %s ֆայլը։"
 
 #: libcore/marlin-file-operations.c:1593 libcore/marlin-file-operations.c:2210
 msgid "You cannot move a folder into itself."
-msgstr ""
+msgstr "Հնարավոր չէ պանակը տեղափոխել ինքն իր մեջ։"
 
 #: libcore/marlin-file-operations.c:1594 libcore/marlin-file-operations.c:2211
 msgid "You cannot copy a folder into itself."
-msgstr ""
+msgstr "Հնարավոր չէ պանակը պատճենել ինքն իր մեջ։"
 
 #: libcore/marlin-file-operations.c:1595 libcore/marlin-file-operations.c:2212
 msgid "The destination folder is inside the source folder."
-msgstr ""
+msgstr "Նպատակակետի պանակը գտնվում է սկզբնաղբյուր պանակի ներսում։"
 
 #: libcore/marlin-file-operations.c:1627
 msgid "You cannot move a file over itself."
-msgstr ""
+msgstr "Հնարավոր չէ ֆայլը տեղափոխել ինքն իր վրա։"
 
 #: libcore/marlin-file-operations.c:1628
 msgid "You cannot copy a file over itself."
-msgstr ""
+msgstr "Հնարավոր չէ ֆայլը պատճենել ինքն իր վրա։"
 
 #: libcore/marlin-file-operations.c:1629
 msgid "The source file would be overwritten by the destination."
-msgstr ""
+msgstr "Սկզբնաղբյուր ֆայլը կվերագրվի նպատակակետի ֆայլով։"
 
 #. TRANSLATORS: %s is a placeholder for the full path of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:1878
 #, c-format
 msgid "Could not remove the already existing file with the same name in %s."
-msgstr ""
+msgstr "Չհաջողվեց հեռացնել նույն անունով արդեն գոյություն ունեցող ֆայլը %s-ում։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
 #: libcore/marlin-file-operations.c:1949
 #, c-format
 msgid "Cannot copy \"%s\" here."
-msgstr ""
+msgstr "«%s»-ը հնարավոր չէ պատճենել այստեղ։"
 
 #. TRANSLATORS: %s is a placeholder for the basename of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:1954
 #, c-format
 msgid "There was an error copying the file into %s."
-msgstr ""
+msgstr "Ֆայլը %s-ի մեջ պատճենելիս սխալ առաջացավ։"
 
 #: libcore/marlin-file-operations.c:2119
 msgid "Copying Files"
-msgstr ""
+msgstr "Ֆայլերի պատճենում"
 
 #. TRANSLATORS: %s is a placeholder for the full path of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:2377
 #, c-format
 msgid "There was an error moving the file into %s."
-msgstr ""
+msgstr "Ֆայլը %s-ի մեջ տեղափոխելիս սխալ առաջացավ։"
 
 #: libcore/marlin-file-operations.c:2570
 msgid "Moving Files"
-msgstr ""
+msgstr "Ֆայլերի տեղափոխում"
 
 #. TRANSLATORS: %s is a placeholder for the basename of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:2697
 #, c-format
 msgid "Error while creating link to %s."
-msgstr ""
+msgstr "Դեպի %s հղումը ստեղծելիս սխալ առաջացավ։"
 
 #: libcore/marlin-file-operations.c:2700
 msgid "Symbolic links only supported for local files"
-msgstr ""
+msgstr "Սիմվոլիկ հղումներն աջակցվում են միայն տեղային ֆայլերի համար"
 
 #: libcore/marlin-file-operations.c:2703
 msgid "The target doesn't support symbolic links."
-msgstr ""
+msgstr "Թիրախը չի աջակցում սիմվոլիկ հղումներին։"
 
 #. TRANSLATORS: %s is a placeholder for the full path of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:2708
 #, c-format
 msgid "There was an error creating the symlink in %s."
-msgstr ""
+msgstr "%s-ում սիմվոլիկ հղումը ստեղծելիս սխալ առաջացավ։"
 
 #: libcore/marlin-file-operations.c:3006
 msgid "Zero files to process"
-msgstr ""
+msgstr "Մշակելու ֆայլեր չկան"
 
 #: libcore/marlin-file-operations.c:3013
 msgid "Cannot copy into trash."
-msgstr ""
+msgstr "Հնարավոր չէ պատճենել աղբարկղի մեջ։"
 
 #: libcore/marlin-file-operations.c:3014 libcore/marlin-file-operations.c:3022
 msgid "It is not permitted to copy files into the trash"
-msgstr ""
+msgstr "Չի թույլատրվում ֆայլեր պատճենել աղբարկղի մեջ"
 
 #: libcore/marlin-file-operations.c:3137
 msgid "untitled folder"
-msgstr ""
+msgstr "անանուն պանակ"
 
 #: libcore/marlin-file-operations.c:3145
 msgid "new file"
-msgstr ""
+msgstr "նոր ֆայլ"
 
 #. TRANSLATORS: %s is a placeholder for the basename of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:3315
 #, c-format
 msgid "Error while creating directory %s."
-msgstr ""
+msgstr "%s պանակը ստեղծելիս սխալ առաջացավ։"
 
 #. TRANSLATORS: %s is a placeholder for the basename of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:3318
 #, c-format
 msgid "Error while creating file %s."
-msgstr ""
+msgstr "%s ֆայլը ստեղծելիս սխալ առաջացավ։"
 
 #. TRANSLATORS: %s is a placeholder for the full path of a file.  It may change position but must not be translated or removed
 #: libcore/marlin-file-operations.c:3324
 #, c-format
 msgid "There was an error creating the directory in %s."
-msgstr ""
+msgstr "%s-ում պանակը ստեղծելիս սխալ առաջացավ։"
 
 #: libcore/ProgressInfo.vala:31 libcore/ProgressInfo.vala:32
 #: libcore/ProgressInfo.vala:33
 msgid "Preparing"
-msgstr ""
+msgstr "Նախապատրաստում"
 
 #: libcore/Resources.vala:22 src/DesktopLauncher.vala:25
 msgid "Files"
-msgstr ""
+msgstr "Files"
 
 #: libcore/Resources.vala:60
 msgid "AFP"
-msgstr ""
+msgstr "AFP"
 
 #: libcore/Resources.vala:61
 msgid "AFC"
-msgstr ""
+msgstr "AFC"
 
 #: libcore/Resources.vala:62
 msgid "DAV"
-msgstr ""
+msgstr "DAV"
 
 #: libcore/Resources.vala:63
 msgid "DAVS"
-msgstr ""
+msgstr "DAVS"
 
 #: libcore/Resources.vala:64
 msgid "FTP"
-msgstr ""
+msgstr "FTP"
 
 #: libcore/Resources.vala:65 src/View/Sidebar/SidebarWindow.vala:53
 msgid "Network"
-msgstr ""
+msgstr "Ցանց"
 
 #: libcore/Resources.vala:66
 msgid "SFTP"
-msgstr ""
+msgstr "SFTP"
 
 #: libcore/Resources.vala:67
 msgid "SMB"
-msgstr ""
+msgstr "SMB"
 
 #: libcore/Resources.vala:68 src/View/Sidebar/BookmarkListBox.vala:173
 msgid "Trash"
-msgstr ""
+msgstr "Աղբարկղ"
 
 #: libcore/Resources.vala:69
 msgid "Recent"
-msgstr ""
+msgstr "Վերջին"
 
 #: libcore/Resources.vala:70
 msgid "MTP"
-msgstr ""
+msgstr "MTP"
 
 #: libcore/Resources.vala:71
 msgid "GPHOTO2"
-msgstr ""
+msgstr "GPHOTO2"
 
 #: libcore/Resources.vala:72 src/Dialogs/VolumePropertiesWindow.vala:41
 #: src/View/Sidebar/DeviceListBox.vala:146
 msgid "File System"
-msgstr ""
+msgstr "Ֆայլային համակարգ"
 
 #: libcore/UndoManager.vala:22
 msgid "Undo Copy"
-msgstr ""
+msgstr "Հետարկել պատճենումը"
 
 #: libcore/UndoManager.vala:24
 msgid "Undo Duplicate"
-msgstr ""
+msgstr "Հետարկել կրկնօրինակումը"
 
 #: libcore/UndoManager.vala:26
 msgid "Undo Move"
-msgstr ""
+msgstr "Հետարկել տեղափոխումը"
 
 #: libcore/UndoManager.vala:28
 msgid "Undo Rename"
-msgstr ""
+msgstr "Հետարկել վերանվանումը"
 
 #: libcore/UndoManager.vala:30
 msgid "Undo Create Empty File"
-msgstr ""
+msgstr "Հետարկել դատարկ ֆայլի ստեղծումը"
 
 #: libcore/UndoManager.vala:32
 msgid "Undo Create File from Template"
-msgstr ""
+msgstr "Հետարկել ձևանմուշից ֆայլի ստեղծումը"
 
 #: libcore/UndoManager.vala:34
 msgid "Undo Create Folder"
-msgstr ""
+msgstr "Հետարկել պանակի ստեղծումը"
 
 #: libcore/UndoManager.vala:36
 msgid "Undo Move to Trash"
-msgstr ""
+msgstr "Հետարկել աղբարկղ տեղափոխումը"
 
 #: libcore/UndoManager.vala:38
 msgid "Undo Create Link"
-msgstr ""
+msgstr "Հետարկել հղման ստեղծումը"
 
 #: libcore/UndoManager.vala:40
 msgid "Undo Restore from Trash"
-msgstr ""
+msgstr "Հետարկել աղբարկղից վերականգնումը"
 
 #: libcore/UndoManager.vala:42
 msgid "Undo Set Permissions"
-msgstr ""
+msgstr "Հետարկել թույլտվությունների սահմանումը"
 
 #: libcore/UndoManager.vala:44
 msgid "Undo Set Permissions Recursively"
-msgstr ""
+msgstr "Հետարկել թույլտվությունների ռեկուրսիվ սահմանումը"
 
 #: libcore/UndoManager.vala:46
 msgid "Undo Change Owner"
-msgstr ""
+msgstr "Հետարկել սեփականատիրոջ փոփոխումը"
 
 #: libcore/UndoManager.vala:48
 msgid "Undo Change Group"
-msgstr ""
+msgstr "Հետարկել խմբի փոփոխումը"
 
 #: libcore/UndoManager.vala:57
 msgid "Redo Copy"
-msgstr ""
+msgstr "Կրկնել պատճենումը"
 
 #: libcore/UndoManager.vala:59
 msgid "Redo Duplicate"
-msgstr ""
+msgstr "Կրկնել կրկնօրինակումը"
 
 #: libcore/UndoManager.vala:61
 msgid "Redo Move"
-msgstr ""
+msgstr "Կրկնել տեղափոխումը"
 
 #: libcore/UndoManager.vala:63
 msgid "Redo Rename"
-msgstr ""
+msgstr "Կրկնել վերանվանումը"
 
 #: libcore/UndoManager.vala:65
 msgid "Redo Create Empty File"
-msgstr ""
+msgstr "Կրկնել դատարկ ֆայլի ստեղծումը"
 
 #: libcore/UndoManager.vala:67
 msgid "Redo Create File from Template"
-msgstr ""
+msgstr "Կրկնել ձևանմուշից ֆայլի ստեղծումը"
 
 #: libcore/UndoManager.vala:69
 msgid "Redo Create Folder"
-msgstr ""
+msgstr "Կրկնել պանակի ստեղծումը"
 
 #: libcore/UndoManager.vala:71
 msgid "Redo Move to Trash"
-msgstr ""
+msgstr "Կրկնել աղբարկղ տեղափոխումը"
 
 #: libcore/UndoManager.vala:73
 msgid "Redo Create Link"
-msgstr ""
+msgstr "Կրկնել հղման ստեղծումը"
 
 #: libcore/UndoManager.vala:75
 msgid "Redo Restore from Trash"
-msgstr ""
+msgstr "Կրկնել աղբարկղից վերականգնումը"
 
 #: libcore/UndoManager.vala:77
 msgid "Redo Set Permissions"
-msgstr ""
+msgstr "Կրկնել թույլտվությունների սահմանումը"
 
 #: libcore/UndoManager.vala:79
 msgid "Redo Set Permissions Recursively"
-msgstr ""
+msgstr "Կրկնել թույլտվությունների ռեկուրսիվ սահմանումը"
 
 #: libcore/UndoManager.vala:81
 msgid "Redo Change Owner"
-msgstr ""
+msgstr "Կրկնել սեփականատիրոջ փոփոխումը"
 
 #: libcore/UndoManager.vala:83
 msgid "Redo Change Group"
-msgstr ""
+msgstr "Կրկնել խմբի փոփոխումը"
 
 #: libcore/UndoManager.vala:380
 msgid "Original location could not be determined"
-msgstr ""
+msgstr "Սկզբնական վայրը չհաջողվեց որոշել"
 
 #: libcore/UndoManager.vala:381
 msgid "Open trash folder and restore manually"
-msgstr ""
+msgstr "Բացեք աղբարկղի պանակն և վերականգնեք ձեռքով"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -849,36 +872,37 @@ msgstr ""
 #: libcore/FileOperations/CommonJob.vala:253
 #, c-format
 msgid "Error while copying to \"%s\"."
-msgstr ""
+msgstr "«%s»-ի մեջ պատճենելիս սխալ առաջացավ։"
 
 #: libcore/FileOperations/CommonJob.vala:156
 msgid "The destination is not a folder."
-msgstr ""
+msgstr "Նպատակակետը պանակ չէ։"
 
 #: libcore/FileOperations/CommonJob.vala:181
 msgid "You do not have permissions to access the destination folder."
-msgstr ""
+msgstr "Դուք նպատակակետի պանակին հասանելիության թույլտվություն չունեք։"
 
 #: libcore/FileOperations/CommonJob.vala:183
 msgid "There was an error getting information about the destination."
-msgstr ""
+msgstr "Նպատակակետի մասին տեղեկությունները ստանալիս սխալ առաջացավ։"
 
 #: libcore/FileOperations/CommonJob.vala:220
 msgid ""
 "There is not enough space on the destination. Try to remove files to make "
 "space."
 msgstr ""
+"Նպատակակետում բավարար տեղ չկա։ Փորձեք հեռացնել ֆայլեր՝ տեղ ազատելու համար։"
 
 #. TRANSLATORS: %s is a placeholder for a size like "2 bytes" or "3 MB".  It must not be translated or removed.
 #. So this represents something like "There is 100 MB available, but 150 MB is required".
 #: libcore/FileOperations/CommonJob.vala:226
 #, c-format
 msgid "There is %s available, but %s is required."
-msgstr ""
+msgstr "Հասանելի է %s, բայց պահանջվում է %s։"
 
 #: libcore/FileOperations/CommonJob.vala:254
 msgid "The destination is read-only."
-msgstr ""
+msgstr "Նպատակակետը միայն կարդալու համար է։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -888,6 +912,7 @@ msgid ""
 "The folder \"%s\" cannot be handled because you do not have permissions to "
 "read it."
 msgstr ""
+"«%s» պանակը հնարավոր չէ մշակել, քանի որ այն կարդալու թույլտվություն չունեք։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -897,6 +922,8 @@ msgid ""
 "Files in the folder \"%s\" cannot be handled because you do not have "
 "permissions to see them."
 msgstr ""
+"«%s» պանակի ֆայլերը հնարավոր չէ մշակել, քանի որ դրանք տեսնելու "
+"թույլտվություն չունեք։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
@@ -906,88 +933,92 @@ msgid ""
 "The file \"%s\" cannot be handled because you do not have permissions to "
 "read it."
 msgstr ""
+"«%s» ֆայլը հնարավոր չէ մշակել, քանի որ այն կարդալու թույլտվություն չունեք։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
 #: libcore/FileOperations/CommonJob.vala:399
 #, c-format
 msgid "There was an error getting information about \"%s\"."
-msgstr ""
+msgstr "«%s»-ի մասին տեղեկությունները ստանալիս սխալ առաջացավ։"
 
 #: libcore/FileOperations/CommonJob.vala:497
 #: src/Dialogs/AbstractPropertiesDialog.vala:67
 msgid "Close"
-msgstr ""
+msgstr "Փակել"
 
 #: libcore/FileOperations/EmptyTrashJob.vala:76
 msgid "Emptying Trash"
-msgstr ""
+msgstr "Աղբարկղը դատարկվում է"
 
 #: libcore/FileOperations/EmptyTrashJob.vala:85
 msgid "Permanently delete all items from Trash?"
-msgstr ""
+msgstr "Ընդմիշտ ջնջե՞լ աղբարկղի բոլոր տարրերը։"
 
 #: libcore/FileOperations/EmptyTrashJob.vala:86
 msgid ""
 "All items in all trash directories, including those on any mounted external "
 "drives, will be permanently deleted."
 msgstr ""
+"Բոլոր աղբարկղերի բոլոր տարրերը, այդ թվում՝ միացված արտաքին կրիչների "
+"աղբարկղերում գտնվողները, ընդմիշտ կջնջվեն։"
 
 #: libcore/FileOperations/EmptyTrashJob.vala:89
 msgid "Permanently delete all items from Trash on this mount?"
-msgstr ""
+msgstr "Ընդմիշտ ջնջե՞լ այս կրիչի աղբարկղի բոլոր տարրերը։"
 
 #: libcore/FileOperations/EmptyTrashJob.vala:90
 msgid "All items in the trash on this mount, will be permanently deleted."
-msgstr ""
+msgstr "Այս կրիչի աղբարկղի բոլոր տարրերն ընդմիշտ կջնջվեն։"
 
 #: libcore/FileOperations/MountUtils.vala:34
 #, c-format
 msgid "Unable to unmount '%s'"
-msgstr ""
+msgstr "Չհաջողվեց անջատել «%s»-ը"
 
 #: libcore/FileOperations/MountUtils.vala:59
 #, c-format
 msgid "Unable to eject '%s'"
-msgstr ""
+msgstr "Չհաջողվեց դուրս հանել «%s»-ը"
 
 #: libcore/FileOperations/MountUtils.vala:126
 #, c-format
 msgid "Unable to mount '%s'"
-msgstr ""
+msgstr "Չհաջողվեց միացնել «%s»-ը"
 
 #: libcore/FileOperations/MountUtils.vala:268
 msgid "Do Not Unmount"
-msgstr ""
+msgstr "Չանջատել"
 
 #: libcore/FileOperations/MountUtils.vala:269
 msgid "Unmounting now might cause a process to fail or to lose data"
-msgstr ""
+msgstr "Հիմա անջատելը կարող է հանգեցնել պրոցեսի խափանման կամ տվյալների կորստի"
 
 #: libcore/FileOperations/MountUtils.vala:270
 msgid ""
 "If you wait, the resource will unmount when all processes finish using it"
 msgstr ""
+"Եթե սպասեք, ռեսուրսը կանջատվի, երբ բոլոր պրոցեսները դադարեն այն օգտագործել"
 
 #: libcore/FileOperations/MountUtils.vala:271
 #, c-format
 msgid "Otherwise choose '%s'"
-msgstr ""
+msgstr "Հակառակ դեպքում ընտրեք «%s»"
 
 #: libcore/FileOperations/MountUtils.vala:289
 #, c-format
 msgid "Please wait. The resource '%s' is in use"
-msgstr ""
+msgstr "Սպասեք։ «%s» ռեսուրսն օգտագործվում է"
 
 #: libcore/FileOperations/MountUtils.vala:291
 #, c-format
 msgid "Please wait. The resource '%s' is in use by other processes"
-msgstr ""
+msgstr "Սպասեք։ «%s» ռեսուրսն օգտագործվում է այլ պրոցեսների կողմից"
 
 #: libcore/FileOperations/MountUtils.vala:293
 #, c-format
 msgid "Other processes using '%s'… \n"
-msgstr ""
+msgstr "«%s»-ն օգտագործող այլ պրոցեսներ… \n"
 
 #: libcore/FileOperations/MountUtils.vala:321
 #: src/Dialogs/AbstractPropertiesDialog.vala:152
@@ -996,7 +1027,7 @@ msgstr ""
 #: src/Dialogs/PropertiesWindow.vala:475 src/Dialogs/PropertiesWindow.vala:514
 #: src/View/DetailsColumn.vala:273
 msgid "Unknown"
-msgstr ""
+msgstr "Անհայտ"
 
 #. TRANSLATORS: %'d is a placeholder for a number. It must not be translated or removed.
 #. %s is a placeholder for a size like "2 bytes" or "3 MB".  It must not be translated or removed.
@@ -1006,7 +1037,7 @@ msgstr ""
 #, c-format
 msgid "Preparing to copy %'d file (%s)"
 msgid_plural "Preparing to copy %'d files (%s)"
-msgstr[0] ""
+msgstr[0] "Նախապատրաստվում է %'d ֆայլի պատճենումը (%s)"
 
 #. TRANSLATORS: %'d is a placeholder for a number. It must not be translated or removed.
 #. %s is a placeholder for a size like "2 bytes" or "3 MB".  It must not be translated or removed.
@@ -1016,51 +1047,51 @@ msgstr[0] ""
 #, c-format
 msgid "Preparing to move %'d file (%s)"
 msgid_plural "Preparing to move %'d files (%s)"
-msgstr[0] ""
+msgstr[0] "Նախապատրաստվում է %'d ֆայլի տեղափոխումը (%s)"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
 #: libcore/FileOperations/CopyMoveJob.vala:91
 #, c-format
 msgid "Creating links in \"%s\""
-msgstr ""
+msgstr "Ստեղծվում են հղումներ «%s»-ում"
 
 #: libcore/FileOperations/CopyMoveJob.vala:96
 #, c-format
 msgid "Making link to %'d file"
 msgid_plural "Making links to %'d files"
-msgstr[0] ""
+msgstr[0] "Ստեղծվում է հղում %'d ֆայլի համար"
 
 #. TRANSLATORS: \"%s\" is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed.
 #. \" is an escaped quotation mark.  This may be replaced with another suitable character (escaped if necessary).
 #: libcore/FileOperations/CopyMoveJob.vala:146
 #, c-format
 msgid "Moving \"%s\" to \"%s\""
-msgstr ""
+msgstr "«%s»-ը տեղափոխվում է «%s»-ի մեջ"
 
 #: libcore/FileOperations/CopyMoveJob.vala:146
 #, c-format
 msgid "Copying \"%s\" to \"%s\""
-msgstr ""
+msgstr "«%s»-ը պատճենվում է «%s»-ի մեջ"
 
 #. TRANSLATORS: \"%s\" is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed.
 #. \" is an escaped quotation mark.  This may be replaced with another suitable character (escaped if necessary).
 #: libcore/FileOperations/CopyMoveJob.vala:150
 #, c-format
 msgid "Duplicating \"%s\""
-msgstr ""
+msgstr "«%s»-ը կրկնօրինակվում է"
 
 #: libcore/FileOperations/CopyMoveJob.vala:160
 #, c-format
 msgid "Moving %'d file (in \"%s\") to \"%s\""
 msgid_plural "Moving %'d files (in \"%s\") to \"%s\""
-msgstr[0] ""
+msgstr[0] "%'d ֆայլ («%s»-ից) տեղափոխվում է «%s»-ի մեջ"
 
 #: libcore/FileOperations/CopyMoveJob.vala:165
 #, c-format
 msgid "Copying %'d file (in \"%s\") to \"%s\""
 msgid_plural "Copying %'d files (in \"%s\") to \"%s\""
-msgstr[0] ""
+msgstr[0] "%'d ֆայլ («%s»-ից) պատճենվում է «%s»-ի մեջ"
 
 #. TRANSLATORS: \"%s\" is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed.
 #. \" is an escaped quotation mark.  This may be replaced with another suitable character (escaped if necessary).
@@ -1068,39 +1099,39 @@ msgstr[0] ""
 #, c-format
 msgid "Duplicating %'d file (in \"%s\")"
 msgid_plural "Duplicating %'d files (in \"%s\")"
-msgstr[0] ""
+msgstr[0] "%'d ֆայլ («%s»-ում) կրկնօրինակվում է"
 
 #: libcore/FileOperations/CopyMoveJob.vala:187
 #, c-format
 msgid "Moving %'d file to \"%s\""
 msgid_plural "Moving %'d files to \"%s\""
-msgstr[0] ""
+msgstr[0] "%'d ֆայլ տեղափոխվում է «%s»-ի մեջ"
 
 #: libcore/FileOperations/CopyMoveJob.vala:192
 #, c-format
 msgid "Copying %'d file to \"%s\""
 msgid_plural "Copying %'d files to \"%s\""
-msgstr[0] ""
+msgstr[0] "%'d ֆայլ պատճենվում է «%s»-ի մեջ"
 
 #: libcore/FileOperations/CopyMoveJob.vala:199
 #, c-format
 msgid "Duplicating %'d file"
 msgid_plural "Duplicating %'d files"
-msgstr[0] ""
+msgstr[0] "Կրկնօրինակվում է %'d ֆայլ"
 
 #. TRANSLATORS: %s is a placeholder for a size like "2 bytes" or "3 MB".  It must not be translated or removed. So this represents something like "4 kb of 4 MB".
 #: libcore/FileOperations/CopyMoveJob.vala:224
 #, c-format
 msgid "%s of %s"
-msgstr ""
+msgstr "%s՝ %s-ից"
 
 #: libcore/FileOperations/CopyMoveJob.vala:228
 msgid "Please wait, finishing move…"
-msgstr ""
+msgstr "Սպասեք, տեղափոխումն ավարտվում է…"
 
 #: libcore/FileOperations/CopyMoveJob.vala:229
 msgid "Please wait, finishing copy…"
-msgstr ""
+msgstr "Սպասեք, պատճենումն ավարտվում է…"
 
 #. TRANSLATORS: The two first %s and the last %s will expand to a size
 #. like "2 bytes" or "3 MB", the third %s to a time duration like
@@ -1112,27 +1143,27 @@ msgstr ""
 #, c-format
 msgid "%s of %s — %s left (%s/sec)"
 msgid_plural "%s of %s — %s left (%s/sec)"
-msgstr[0] ""
+msgstr[0] "%s՝ %s-ից — մնացել է %s (%s/վրկ)"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
 #: libcore/FileOperations/CopyMoveJob.vala:261
 #, c-format
 msgid "Preparing to move to \"%s\""
-msgstr ""
+msgstr "Նախապատրաստվում է տեղափոխումը «%s»-ի մեջ"
 
 #: libcore/FileOperations/CopyMoveJob.vala:266
 #, c-format
 msgid "Preparing to move %'d file"
 msgid_plural "Preparing to move %'d files"
-msgstr[0] ""
+msgstr[0] "Նախապատրաստվում է %'d ֆայլի տեղափոխումը"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
 #: libcore/FileOperations/DeleteJob.vala:55
 #, c-format
 msgid "Are you sure you want to permanently delete \"%s\" from the trash?"
-msgstr ""
+msgstr "Համոզվա՞ծ եք, որ ցանկանում եք «%s»-ն ընդմիշտ ջնջել աղբարկղից։"
 
 #: libcore/FileOperations/DeleteJob.vala:57
 #, c-format
@@ -1143,38 +1174,39 @@ msgid_plural ""
 "Are you sure you want to permanently delete the %'d selected items from the "
 "trash?"
 msgstr[0] ""
+"Համոզվա՞ծ եք, որ ցանկանում եք ընդմիշտ ջնջել %'d ընտրված տարրն աղբարկղից։"
 
 #: libcore/FileOperations/DeleteJob.vala:63
 msgid "If you delete an item, it will be permanently lost."
-msgstr ""
+msgstr "Եթե ջնջեք տարրը, այն ընդմիշտ կկորչի։"
 
 #. TRANSLATORS: '\"%s\"' is a placeholder for the quoted basename of a file.  It may change position but must not be translated or removed
 #. '\"' is an escaped quoted mark.  This may be replaced with another suitable character (escaped if necessary)
 #: libcore/FileOperations/DeleteJob.vala:78
 #, c-format
 msgid "Permanently delete “%s”?"
-msgstr ""
+msgstr "Ընդմիշտ ջնջե՞լ «%s»-ը։"
 
 #: libcore/FileOperations/DeleteJob.vala:80
 #, c-format
 msgid "Are you sure you want to permanently delete the %'d selected item?"
 msgid_plural ""
 "Are you sure you want to permanently delete the %'d selected items?"
-msgstr[0] ""
+msgstr[0] "Համոզվա՞ծ եք, որ ցանկանում եք ընդմիշտ ջնջել %'d ընտրված տարրը։"
 
 #: libcore/FileOperations/DeleteJob.vala:86
 msgid "Deleted items are not sent to Trash and are not recoverable."
-msgstr ""
+msgstr "Ջնջված տարրերը չեն ուղարկվում աղբարկղ և չեն կարող վերականգնվել։"
 
 #: libcore/FileOperations/DeleteJob.vala:109
 #, c-format
 msgid "%'d file left to delete"
 msgid_plural "%'d files left to delete"
-msgstr[0] ""
+msgstr[0] "Մնացել է ջնջել %'d ֆայլ"
 
 #: libcore/FileOperations/DeleteJob.vala:114
 msgid "Deleting files"
-msgstr ""
+msgstr "Ֆայլերը ջնջվում են"
 
 #. TRANSLATORS: %s will expand to a time like "2 minutes". It must not be translated or removed.
 #. The singular/plural form will be used depending on the remaining time (i.e. the %s argument).
@@ -1182,7 +1214,7 @@ msgstr ""
 #, c-format
 msgid "%s left"
 msgid_plural "%s left"
-msgstr[0] ""
+msgstr[0] "Մնացել է %s"
 
 #. TRANSLATORS: %'d is a placeholder for a number. It must not be translated or removed.
 #. %s is a placeholder for a size like "2 bytes" or "3 MB".  It must not be translated or removed.
@@ -1192,346 +1224,345 @@ msgstr[0] ""
 #, c-format
 msgid "Preparing to delete %'d file (%s)"
 msgid_plural "Preparing to delete %'d files (%s)"
-msgstr[0] ""
+msgstr[0] "Նախապատրաստվում է %'d ֆայլի ջնջումը (%s)"
 
 #: libcore/FileOperations/DeleteJob.vala:155
 msgid "Moving files to trash"
-msgstr ""
+msgstr "Ֆայլերը տեղափոխվում են աղբարկղ"
 
 #: libcore/FileOperations/DeleteJob.vala:158
 #, c-format
 msgid "%'d file left to trash"
 msgid_plural "%'d files left to trash"
-msgstr[0] ""
+msgstr[0] "Մնացել է աղբարկղ տեղափոխել %'d ֆայլ"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:32
 msgid "Public FTP"
-msgstr "Հասարակական FTP"
+msgstr "Հանրային FTP"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:38
 msgid "FTP (with login)"
-msgstr ""
+msgstr "FTP (մուտքանունով)"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:45
 msgid "SSH"
-msgstr ""
+msgstr "SSH"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:51
 msgid "AFP (Apple Filing Protocol)"
-msgstr ""
+msgstr "AFP (Apple Filing Protocol)"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:57
 msgid "Windows share"
-msgstr ""
+msgstr "Windows-ի ընդհանուր պանակ"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:63
 msgid "WebDAV (HTTP)"
-msgstr ""
+msgstr "WebDAV (HTTP)"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:70
 msgid "Secure WebDAV (HTTPS)"
-msgstr ""
+msgstr "Անվտանգ WebDAV (HTTPS)"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:112
 msgid "Server Details"
-msgstr ""
+msgstr "Սերվերի մանրամասներ"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:116
 msgid "Server name or IP address"
-msgstr ""
+msgstr "Սերվերի անունը կամ IP հասցեն"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:119
 msgid "Server:"
-msgstr ""
+msgstr "Սերվերը՝"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:129
 msgid "Port:"
-msgstr ""
+msgstr "Պորտը՝"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:156
 #: libcore/View/Dialogs/FileConflictDialog.vala:89
 #: libcore/View/Dialogs/FileConflictDialog.vala:123
 #: src/Dialogs/PropertiesWindow.vala:242
 msgid "Type:"
-msgstr ""
+msgstr "Տեսակը՝"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:161
 msgid "Name of share on server (Optional)"
-msgstr ""
+msgstr "Սերվերի ընդհանուր պանակի անունը (ոչ պարտադիր)"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:164
 msgid "Share:"
-msgstr ""
+msgstr "Ընդհանուր պանակը՝"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:167
 msgid "Path of shared folder on server (Optional)"
-msgstr ""
+msgstr "Սերվերի ընդհանուր պանակի ուղին (ոչ պարտադիր)"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:171
-#, fuzzy
 msgid "Folder:"
-msgstr "Թղթապանակ"
+msgstr "Պանակը՝"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:175
 msgid "User Details"
-msgstr ""
+msgstr "Օգտատիրոջ մանրամասներ"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:180
 msgid "Name of Windows domain"
-msgstr ""
+msgstr "Windows տիրույթի անունը"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:182
 msgid "Domain name:"
-msgstr ""
+msgstr "Տիրույթի անունը՝"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:187
 msgid "Name of user on server"
-msgstr ""
+msgstr "Օգտատիրոջ անունը սերվերում"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:189
 msgid "User name:"
-msgstr ""
+msgstr "Օգտանունը՝"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:197
 msgid "Password:"
-msgstr ""
+msgstr "Գաղտնաբառը՝"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:199
 msgid "Remember this password"
-msgstr ""
+msgstr "Հիշել այս գաղտնաբառը"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:209
 msgid "Connect"
-msgstr ""
+msgstr "Միանալ"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:216
 msgid "Continue"
-msgstr ""
+msgstr "Շարունակել"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:266
 msgid "Connecting…"
-msgstr ""
+msgstr "Միանում է…"
 
 #: libcore/View/Dialogs/ConnectServerDialog.vala:373
 msgid "Please verify your user details."
-msgstr ""
+msgstr "Ստուգեք Ձեր օգտատիրոջ տվյալները։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:64
 msgid "File conflict"
-msgstr ""
+msgstr "Ֆայլերի բախում"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:77
 msgid "Original file"
-msgstr ""
+msgstr "Սկզբնական ֆայլ"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:79
 #: libcore/View/Dialogs/FileConflictDialog.vala:113
 #: src/Dialogs/PropertiesWindow.vala:546 src/View/DetailsColumn.vala:122
 msgid "Size:"
-msgstr ""
+msgstr "Չափը՝"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:97
 #: libcore/View/Dialogs/FileConflictDialog.vala:131
 msgid "Last modified:"
-msgstr ""
+msgstr "Վերջին փոփոխությունը՝"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:111
 msgid "Replace with"
-msgstr ""
+msgstr "Փոխարինող ֆայլ"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:145
 msgid "Reset"
-msgstr ""
+msgstr "Վերակայել"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:154
 msgid "_Select a new name for the destination"
-msgstr ""
+msgstr "_Ընտրեք նոր անուն նպատակակետի համար"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:158
 msgid "Apply this action to all files"
-msgstr ""
+msgstr "Կիրառել այս գործողությունը բոլոր ֆայլերի նկատմամբ"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:160
 #: libcore/View/Dialogs/StockDialogs.vala:22
 msgid "_Skip"
-msgstr ""
+msgstr "_Բաց թողնել"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:161
 msgid "Re_name"
-msgstr ""
+msgstr "Վերա_նվանել"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:163
 msgid "Keep Newest"
-msgstr ""
+msgstr "Պահել ամենանորը"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:164
 msgid "Skip if original was modified more recently"
-msgstr ""
+msgstr "Բաց թողնել, եթե սկզբնական ֆայլն ավելի ուշ է փոփոխվել"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:281
 #, c-format
 msgid "Merge folder \"%s\"?"
-msgstr ""
+msgstr "Միավորե՞լ «%s» պանակը։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:282
 msgid ""
 "Merging will ask for confirmation before replacing any files in the folder "
 "that conflict with the files being copied."
 msgstr ""
+"Միավորելիս հաստատում կպահանջվի՝ նախքան պանակի այն ֆայլերը փոխարինելը, որոնք "
+"բախվում են պատճենվող ֆայլերին։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:284
 #, c-format
 msgid "An older folder with the same name already exists in \"%s\"."
-msgstr ""
+msgstr "«%s»-ում արդեն կա նույն անունով ավելի հին պանակ։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:286
 #, c-format
 msgid "A newer folder with the same name already exists in \"%s\"."
-msgstr ""
+msgstr "«%s»-ում արդեն կա նույն անունով ավելի նոր պանակ։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:288
 #, c-format
 msgid "Another folder with the same name already exists in \"%s\"."
-msgstr ""
+msgstr "«%s»-ում արդեն կա նույն անունով մեկ այլ պանակ։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:291
 #, c-format
 msgid "Replace folder \"%s\"?"
-msgstr "Փոխարինե՞լ \"%s\" թղթապանակը"
+msgstr "Փոխարինե՞լ «%s» պանակը։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:292
 msgid "Replacing it will remove all files in the folder."
-msgstr ""
+msgstr "Փոխարինելիս պանակի բոլոր ֆայլերը կհեռացվեն։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:293
 #, c-format
 msgid "A folder with the same name already exists in \"%s\"."
-msgstr ""
+msgstr "«%s»-ում արդեն կա նույն անունով պանակ։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:296
 #, c-format
 msgid "Replace file \"%s\"?"
-msgstr ""
+msgstr "Փոխարինե՞լ «%s» ֆայլը։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:297
 msgid "Replacing it will overwrite its content."
-msgstr ""
+msgstr "Փոխարինելիս դրա բովանդակությունը կվերագրվի։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:300
 #, c-format
 msgid "An older file with the same name already exists in \"%s\"."
-msgstr ""
+msgstr "«%s»-ում արդեն կա նույն անունով ավելի հին ֆայլ։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:302
 #, c-format
 msgid "A newer file with the same name already exists in \"%s\"."
-msgstr ""
+msgstr "«%s»-ում արդեն կա նույն անունով ավելի նոր ֆայլ։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:304
 #, c-format
 msgid "Another file with the same name already exists in \"%s\"."
-msgstr ""
+msgstr "«%s»-ում արդեն կա նույն անունով մեկ այլ ֆայլ։"
 
 #: libcore/View/Dialogs/FileConflictDialog.vala:336
 msgid "Merge"
-msgstr ""
+msgstr "Միավորել"
 
 #: libcore/View/Dialogs/StockDialogs.vala:20
-#, fuzzy
 msgid "_Cancel"
-msgstr "Հրաժարվել"
+msgstr "_Չեղարկել"
 
 #: libcore/View/Dialogs/StockDialogs.vala:21
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:333
 msgid "Delete"
-msgstr ""
+msgstr "Ջնջել"
 
 #: libcore/View/Dialogs/StockDialogs.vala:23
 msgid "S_kip All"
-msgstr ""
+msgstr "Բաց թողնել _բոլորը"
 
 #: libcore/View/Dialogs/StockDialogs.vala:24
 msgid "_Retry"
-msgstr ""
+msgstr "_Կրկին փորձել"
 
 #: libcore/View/Dialogs/StockDialogs.vala:25
 msgid "Delete _All"
-msgstr ""
+msgstr "Ջնջել _բոլորը"
 
 #: libcore/View/Dialogs/StockDialogs.vala:26
 msgid "_Replace"
-msgstr ""
+msgstr "_Փոխարինել"
 
 #: libcore/View/Dialogs/StockDialogs.vala:27
 msgid "Replace _All"
-msgstr ""
+msgstr "Փոխարինել _բոլորը"
 
 #: libcore/View/Dialogs/StockDialogs.vala:28
 msgid "_Merge"
-msgstr ""
+msgstr "_Միավորել"
 
 #: libcore/View/Dialogs/StockDialogs.vala:29
 msgid "Merge _All"
-msgstr ""
+msgstr "Միավորել _բոլորը"
 
 #: libcore/View/Dialogs/StockDialogs.vala:30
 msgid "Copy _Anyway"
-msgstr ""
+msgstr "Պատճենել _այնուամենայնիվ"
 
 #: libcore/View/Dialogs/StockDialogs.vala:31
 msgid "Empty _Trash"
-msgstr ""
+msgstr "Դատարկել _աղբարկղը"
 
 #: libcore/View/HeaderBar/BasicBreadcrumbsEntry.vala:201
 #, c-format
 msgid "Navigate to %s"
-msgstr ""
+msgstr "Անցնել՝ %s"
 
 #: libcore/View/HeaderBar/BasicBreadcrumbsEntry.vala:312
 #, c-format
 msgid "Go to %s"
-msgstr ""
+msgstr "Գնալ՝ %s"
 
 #: libcore/View/HeaderBar/BasicBreadcrumbsEntry.vala:389
-#, fuzzy
 msgid "Type Path"
-msgstr "Տեսակ"
+msgstr "Մուտքագրեք ուղին"
 
 #: libcore/View/HeaderBar/BasicLocationBar.vala:88
 msgid "Type a path"
-msgstr ""
+msgstr "Մուտքագրեք ուղին"
 
 #: libcore/View/HeaderBar/ViewSwitcher.vala:21
 msgid "View as Grid"
-msgstr ""
+msgstr "Ցույց տալ ցանցի տեսքով"
 
 #: libcore/View/HeaderBar/ViewSwitcher.vala:31
 msgid "View as List"
-msgstr ""
+msgstr "Ցույց տալ ցուցակի տեսքով"
 
 #: libcore/View/HeaderBar/ViewSwitcher.vala:42
 msgid "View in Columns"
-msgstr ""
+msgstr "Ցույց տալ սյունակների տեսքով"
 
 #: plugins/pantheon-files-trash/plugin.vala:19
 msgid "Restore All"
-msgstr ""
+msgstr "Վերականգնել բոլորը"
 
 #: plugins/pantheon-files-trash/plugin.vala:20
 msgid "Empty the Trash"
-msgstr ""
+msgstr "Դատարկել աղբարկղը"
 
 #: plugins/pantheon-files-trash/plugin.vala:21
 msgid "Restore Selected"
-msgstr ""
+msgstr "Վերականգնել ընտրվածները"
 
 #: plugins/pantheon-files-trash/plugin.vala:22
 msgid "Delete Selected"
-msgstr ""
+msgstr "Ջնջել ընտրվածները"
 
 #: plugins/send-by-email/plugin.vala:42
 msgid "Send by Email"
-msgstr ""
+msgstr "Ուղարկել էլ. փոստով"
 
 #: src/Application.vala:64
 msgid ""
@@ -1539,312 +1570,312 @@ msgid ""
 "\n"
 "Browse the file system with the file manager"
 msgstr ""
+"\n"
+"\n"
+"Դիտել ֆայլային համակարգը ֆայլերի կառավարիչով"
 
 #: src/Application.vala:65
 msgid "Show the version of the program"
-msgstr ""
+msgstr "Ցույց տալ ծրագրի տարբերակը"
 
 #: src/Application.vala:71
 msgid "Open one or more URIs, each in their own tab"
-msgstr ""
+msgstr "Բացել մեկ կամ մի քանի URI՝ յուրաքանչյուրն իր ներդիրում"
 
 #: src/Application.vala:72 src/View/AbstractDirectoryView.vala:1926
 msgid "New Window"
-msgstr ""
+msgstr "Նոր պատուհան"
 
 #: src/Application.vala:73
 msgid "Quit Files"
-msgstr ""
+msgstr "Փակել Files-ը"
 
 #: src/Application.vala:74
 msgid "Enable debug logging"
-msgstr ""
+msgstr "Միացնել վրիպազերծման գրանցումը"
 
 #: src/Application.vala:77
 msgid "[URI…]"
-msgstr ""
+msgstr "[URI…]"
 
 #: src/Application.vala:89
 msgid "Error: Running Files as root using sudo is not possible."
-msgstr ""
+msgstr "Սխալ՝ Files-ը sudo-ի միջոցով root իրավունքներով գործարկել հնարավոր չէ։"
 
 #: src/Application.vala:90
 msgid "Please use the command: io.elementary.files-pkexec [folder]"
-msgstr ""
+msgstr "Օգտագործեք հետևյալ հրամանը՝ io.elementary.files-pkexec [folder]"
 
 #: src/Application.vala:107
 msgid "--quit cannot be used with URIs."
-msgstr ""
+msgstr "--quit-ը չի կարող օգտագործվել URI-ների հետ։"
 
 #: src/DesktopLauncher.vala:21
 msgid "Browse your files"
-msgstr ""
+msgstr "Դիտեք Ձեր ֆայլերը"
 
 #: src/DesktopLauncher.vala:22
-#, fuzzy
 msgid "File Manager"
-msgstr "Ֆայլի անվանումը"
+msgstr "Ֆայլերի կառավարիչ"
 
 #: src/DesktopLauncher.vala:23
 msgid "New _Window"
-msgstr ""
+msgstr "Նոր _պատուհան"
 
 #: src/DesktopLauncher.vala:24
 msgid "New Window As _Administrator"
-msgstr ""
+msgstr "Նոր պատուհան որպես _ադմինիստրատոր"
 
 #: src/ProgressUIHandler.vala:131 src/ProgressUIHandler.vala:187
 msgid "File Operations"
-msgstr ""
+msgstr "Ֆայլային գործողություններ"
 
 #. TRANSLATORS: %s will be replaced by the title of the file operation
 #: src/ProgressUIHandler.vala:181
 #, c-format
 msgid "Completed %s"
-msgstr ""
+msgstr "Ավարտվել է՝ %s"
 
 #: src/ProgressUIHandler.vala:184
 msgid "All file operations have ended"
-msgstr ""
+msgstr "Բոլոր ֆայլային գործողություններն ավարտվել են"
 
 #: src/Dialogs/AbstractPropertiesDialog.vala:44
 msgid "Info"
-msgstr ""
+msgstr "Տեղեկություններ"
 
 #: src/Dialogs/AbstractPropertiesDialog.vala:53
 msgid "General"
-msgstr ""
+msgstr "Ընդհանուր"
 
 #: src/Dialogs/AbstractPropertiesDialog.vala:120
 msgid "Device Usage"
-msgstr ""
+msgstr "Սարքի օգտագործումը"
 
 #: src/Dialogs/AbstractPropertiesDialog.vala:143
 #, c-format
 msgid "%s free out of %s"
-msgstr ""
+msgstr "Ազատ է %s՝ %s-ից"
 
 #: src/Dialogs/AbstractPropertiesDialog.vala:151
 msgid "Capacity:"
-msgstr ""
+msgstr "Տարողությունը՝"
 
 #: src/Dialogs/AbstractPropertiesDialog.vala:154
 msgid "Available:"
-msgstr ""
+msgstr "Հասանելի է՝"
 
 #: src/Dialogs/AbstractPropertiesDialog.vala:157
 msgid "Used:"
-msgstr ""
+msgstr "Օգտագործված է՝"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:21
 msgid "Original filename"
-msgstr ""
+msgstr "Սկզբնական ֆայլի անուն"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:23
 msgid "Modified original"
-msgstr ""
+msgstr "Փոփոխված սկզբնական անուն"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:25
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:252
 msgid "New basename"
-msgstr ""
+msgstr "Նոր հիմնական անուն"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:66
-#, fuzzy
 msgid "Bulk Rename"
-msgstr "Ֆայլի անվանումը"
+msgstr "Խմբային վերանվանում"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:72
 #: src/View/Sidebar/BookmarkRow.vala:338
 msgid "Rename"
-msgstr ""
+msgstr "Վերանվանել"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:81
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:87
 msgid "Number Sequence"
-msgstr ""
+msgstr "Թվային հաջորդականություն"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:83
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:89
 msgid "Fixed Text"
-msgstr ""
+msgstr "Հաստատուն տեքստ"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:93
 msgid "Add Prefix…"
-msgstr ""
+msgstr "Ավելացնել նախածանց…"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:112
 msgid "Add Suffix…"
-msgstr ""
+msgstr "Ավելացնել վերջածանց…"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:129
 msgid "Basename:"
-msgstr ""
+msgstr "Հիմնական անունը՝"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:163
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:243
 msgid "Original Basename"
-msgstr ""
+msgstr "Սկզբնական հիմնական անուն"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:168
 msgid "Replacement text"
-msgstr ""
+msgstr "Փոխարինող տեքստ"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:186
 msgid "Number in order of:"
-msgstr ""
+msgstr "Համարակալել ըստ՝"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:261
 msgid "Text to be replaced"
-msgstr ""
+msgstr "Փոխարինվող տեքստ"
 
 #: src/Dialogs/BulkRenamer/RenamerDialog.vala:328
 msgid "Apply"
-msgstr ""
+msgstr "Կիրառել"
 
 #: src/Dialogs/BulkRenamer/RenamerListRow.vala:70
 msgid "Ignored"
-msgstr ""
+msgstr "Անտեսված"
 
 #: src/Dialogs/BulkRenamer/RenamerListRow.vala:70
 msgid "Name is not changed"
-msgstr ""
+msgstr "Անունը չի փոխվել"
 
 #: src/Dialogs/BulkRenamer/RenamerListRow.vala:74
 msgid "Cannot rename"
-msgstr ""
+msgstr "Հնարավոր չէ վերանվանել"
 
 #: src/Dialogs/BulkRenamer/RenamerListRow.vala:74
 msgid "Name is invalid or already exists"
-msgstr ""
+msgstr "Անունն անվավեր է կամ արդեն գոյություն ունի"
 
 #: src/Dialogs/BulkRenamer/RenamerListRow.vala:78
-#, fuzzy
 msgid "Will be renamed"
-msgstr "Ֆայլի անվանումը"
+msgstr "Կվերանվանվի"
 
 #: src/Dialogs/BulkRenamer/RenamerModifier.vala:43
 msgid "Reverse Order"
-msgstr ""
+msgstr "Հակառակ կարգ"
 
 #: src/Dialogs/BulkRenamer/RenamerModifier.vala:52
 msgid "Start Number"
-msgstr ""
+msgstr "Սկզբնական թիվը"
 
 #: src/Dialogs/BulkRenamer/RenamerModifier.vala:60
 msgid "Digits"
-msgstr ""
+msgstr "Թվանշաններ"
 
 #: src/Dialogs/BulkRenamer/RenamerModifier.vala:150
 msgid "Separator"
-msgstr ""
+msgstr "Բաժանիչ"
 
 #: src/Dialogs/BulkRenamer/RenamerModifier.vala:310
 #, c-format
 msgid "%0*d,%0*d,%0*d…"
-msgstr ""
+msgstr "%0*d,%0*d,%0*d…"
 
 #: src/Dialogs/ChooseAppDialog.vala:50
 msgid "Set as default"
-msgstr ""
+msgstr "Սահմանել որպես լռելյայն"
 
 #: src/Dialogs/PropertiesWindow.vala:116
 #: src/View/AbstractDirectoryView.vala:2035
 #: src/View/Sidebar/AbstractMountableRow.vala:277
 msgid "Properties"
-msgstr ""
+msgstr "Հատկություններ"
 
 #: src/Dialogs/PropertiesWindow.vala:220
 msgid "Permissions"
-msgstr ""
+msgstr "Թույլտվություններ"
 
 #: src/Dialogs/PropertiesWindow.vala:263
 msgid "Contains:"
-msgstr ""
+msgstr "Պարունակում է՝"
 
 #: src/Dialogs/PropertiesWindow.vala:277
 #, c-format
 msgid "%i file could not be read due to permissions or other errors."
 msgid_plural "%i files could not be read due to permissions or other errors."
 msgstr[0] ""
-msgstr[1] ""
+"%i ֆայլ չհաջողվեց կարդալ թույլտվությունների բացակայության կամ այլ սխալների "
+"պատճառով։"
 
 #: src/Dialogs/PropertiesWindow.vala:282
 msgid "Actual Size Could Be Larger"
-msgstr ""
+msgstr "Իրական չափը կարող է ավելի մեծ լինել"
 
 #: src/Dialogs/PropertiesWindow.vala:303 src/Dialogs/PropertiesWindow.vala:322
 msgid "unknown"
-msgstr ""
+msgstr "անհայտ"
 
 #: src/Dialogs/PropertiesWindow.vala:486 src/View/DetailsColumn.vala:314
 msgid "Loading…"
-msgstr ""
+msgstr "Բեռնվում է…"
 
 #: src/Dialogs/PropertiesWindow.vala:520 src/View/DetailsColumn.vala:283
 msgid "Could not be determined"
-msgstr ""
+msgstr "Չհաջողվեց որոշել"
 
 #: src/Dialogs/PropertiesWindow.vala:568 src/View/DetailsColumn.vala:145
 msgid "Created:"
-msgstr ""
+msgstr "Ստեղծված է՝"
 
 #: src/Dialogs/PropertiesWindow.vala:582 src/View/DetailsColumn.vala:160
 msgid "Modified:"
-msgstr ""
+msgstr "Փոփոխված է՝"
 
 #: src/Dialogs/PropertiesWindow.vala:598 src/View/DetailsColumn.vala:176
 msgid "Deleted:"
-msgstr ""
+msgstr "Ջնջված է՝"
 
 #: src/Dialogs/PropertiesWindow.vala:608 src/View/DetailsColumn.vala:185
 msgid "Media type:"
-msgstr ""
+msgstr "Մեդիայի տեսակը՝"
 
 #: src/Dialogs/PropertiesWindow.vala:615 src/View/DetailsColumn.vala:192
 msgid "Resolution:"
-msgstr ""
+msgstr "Լուծաչափը՝"
 
 #: src/Dialogs/PropertiesWindow.vala:623
 #: src/Dialogs/VolumePropertiesWindow.vala:76
 msgid "Location:"
-msgstr ""
+msgstr "Վայրը՝"
 
 #: src/Dialogs/PropertiesWindow.vala:633 src/View/DetailsColumn.vala:200
 msgid "Target:"
-msgstr ""
+msgstr "Թիրախը՝"
 
 #: src/Dialogs/PropertiesWindow.vala:641 src/View/DetailsColumn.vala:210
 msgid "Original Location:"
-msgstr ""
+msgstr "Սկզբնական վայրը՝"
 
 #: src/Dialogs/PropertiesWindow.vala:664
 #: src/View/AbstractDirectoryView.vala:2005
 msgid "Other Application…"
-msgstr ""
+msgstr "Այլ հավելված…"
 
 #: src/Dialogs/PropertiesWindow.vala:684
 msgid "Open with:"
-msgstr ""
+msgstr "Բացել օգնությամբ՝"
 
 #: src/Dialogs/PropertiesWindow.vala:951
 msgid "Unable to determine file ownership and permissions"
-msgstr ""
+msgstr "Չհաջողվեց որոշել ֆայլի սեփականատիրոջն ու թույլտվությունները"
 
 #: src/Dialogs/PropertiesWindow.vala:958
 msgid "Owner:"
-msgstr ""
+msgstr "Սեփականատերը՝"
 
 #: src/Dialogs/PropertiesWindow.vala:959
 msgid "Group:"
-msgstr ""
+msgstr "Խումբը՝"
 
 #: src/Dialogs/PropertiesWindow.vala:1261
 #, c-format
 msgid "%u subfolder"
 msgid_plural "%u subfolders"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u ենթապանակ"
 
 #: src/Dialogs/PropertiesWindow.vala:1265
 #: src/Dialogs/PropertiesWindow.vala:1287 src/View/Widgets/OverlayBar.vala:192
@@ -1852,208 +1883,207 @@ msgstr[1] ""
 #, c-format
 msgid "%u file"
 msgid_plural "%u files"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u ֆայլ"
 
 #: src/Dialogs/PropertiesWindow.vala:1283 src/View/Widgets/OverlayBar.vala:191
 #, c-format
 msgid "%u folder"
 msgid_plural "%u folders"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u պանակ"
 
 #: src/Dialogs/PropertiesWindow.vala:1292
 #, c-format
 msgid "%u selected item"
 msgid_plural "%u selected items"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%u ընտրված տարր"
 
 #. TRANSLATORS: total (folders, files)
 #: src/Dialogs/PropertiesWindow.vala:1294
 #, c-format
 msgid "%s (%s, %s)"
-msgstr ""
+msgstr "%s (%s, %s)"
 
 #: src/Dialogs/VolumePropertiesWindow.vala:25
 msgid "Disk Properties"
-msgstr ""
+msgstr "Սկավառակի հատկությունները"
 
 #: src/Dialogs/VolumePropertiesWindow.vala:86
 msgid "Format:"
-msgstr ""
+msgstr "Ձևաչափը՝"
 
 #: src/Utils/MimeActions.vala:282
 msgid "Multiple file types selected"
-msgstr ""
+msgstr "Ընտրված են տարբեր տեսակի ֆայլեր"
 
 #: src/Utils/MimeActions.vala:283
 msgid "No single app can open all these types of file"
-msgstr ""
+msgstr "Ոչ մի հավելված չի կարող բացել այս տեսակի բոլոր ֆայլերը"
 
 #: src/Utils/MimeActions.vala:311
 msgid "Failed to open files"
-msgstr ""
+msgstr "Չհաջողվեց բացել ֆայլերը"
 
 #: src/Utils/MimeActions.vala:321
 msgid "Could not open URIs"
-msgstr ""
+msgstr "Չհաջողվեց բացել URI-ները"
 
 #: src/Utils/MimeActions.vala:324
 msgid "Could not open files or URIs with this app"
-msgstr ""
+msgstr "Չհաջողվեց բացել ֆայլերը կամ URI-ներն այս հավելվածով"
 
 #: src/Utils/Permissions.vala:29
 msgid "Owner"
-msgstr ""
+msgstr "Սեփականատեր"
 
 #: src/Utils/Permissions.vala:31
 msgid "Group"
-msgstr ""
+msgstr "Խումբ"
 
 #: src/Utils/Permissions.vala:34
 msgid "Everyone"
-msgstr ""
+msgstr "Բոլորը"
 
 #: src/View/AbstractDirectoryView.vala:313
 msgid "This folder only contains hidden files"
-msgstr ""
+msgstr "Այս պանակը պարունակում է միայն թաքնված ֆայլեր"
 
 #: src/View/AbstractDirectoryView.vala:320
 #: src/View/AbstractDirectoryView.vala:326
 msgid "Show"
-msgstr ""
+msgstr "Ցուցադրել"
 
 #: src/View/AbstractDirectoryView.vala:326
 msgid "Hide"
-msgstr ""
+msgstr "Թաքցնել"
 
 #: src/View/AbstractDirectoryView.vala:877
 #: src/View/AbstractDirectoryView.vala:1203
 msgid "Cannot execute this file"
-msgstr ""
+msgstr "Հնարավոր չէ գործարկել այս ֆայլը"
 
 #. TRANSLATORS: '%s' is a quoted placehorder for the name of a file. It can be moved but not omitted
 #: src/View/AbstractDirectoryView.vala:887
 #, c-format
 msgid "“%s” must be moved from Trash before opening"
-msgstr ""
+msgstr "Բացելուց առաջ «%s»-ը պետք է տեղափոխել աղբարկղից"
 
 #: src/View/AbstractDirectoryView.vala:888
 msgid ""
 "Files inside Trash cannot be opened. To open this file, it must be moved "
 "elsewhere."
 msgstr ""
+"Աղբարկղում գտնվող ֆայլերը հնարավոր չէ բացել։ Այս ֆայլը բացելու համար այն "
+"պետք է տեղափոխել այլ վայր։"
 
 #: src/View/AbstractDirectoryView.vala:903
 msgid "Cannot open this file"
-msgstr ""
+msgstr "Հնարավոր չէ բացել այս ֆայլը"
 
 #: src/View/AbstractDirectoryView.vala:916
 msgid "Cannot identify file type to open"
-msgstr ""
+msgstr "Հնարավոր չէ որոշել բացվող ֆայլի տեսակը"
 
 #: src/View/AbstractDirectoryView.vala:1639
 msgid "Cannot drop this file"
-msgstr ""
+msgstr "Այս ֆայլը հնարավոր չէ այստեղ գցել"
 
 #: src/View/AbstractDirectoryView.vala:1640
 msgid "Invalid file name provided"
-msgstr ""
+msgstr "Նշված ֆայլի անունն անվավեր է"
 
 #: src/View/AbstractDirectoryView.vala:1912 src/View/Window.vala:252
 msgid "New Tab"
-msgstr ""
+msgstr "Նոր ներդիր"
 
 #: src/View/AbstractDirectoryView.vala:1949
 msgid "Run"
-msgstr ""
+msgstr "Գործարկել"
 
 #: src/View/AbstractDirectoryView.vala:1956
 #, c-format
 msgid "Open in %s"
-msgstr ""
+msgstr "Բացել %s-ում"
 
 #: src/View/AbstractDirectoryView.vala:2015
 msgid "Open in"
-msgstr ""
+msgstr "Բացել հետևյալում"
 
 #: src/View/AbstractDirectoryView.vala:2017
 #: src/View/Widgets/BreadcrumbsEntry.vala:446
 msgid "Open with"
-msgstr ""
+msgstr "Բացել օգնությամբ"
 
 #: src/View/AbstractDirectoryView.vala:2028
 msgid "Add to Bookmarks"
-msgstr ""
+msgstr "Ավելացնել էջանիշներին"
 
 #: src/View/AbstractDirectoryView.vala:2048
 msgid "Select All"
-msgstr ""
+msgstr "Ընտրել բոլորը"
 
 #: src/View/AbstractDirectoryView.vala:2057
 msgid "Invert Selection"
-msgstr ""
+msgstr "Շրջել ընտրությունը"
 
 #: src/View/AbstractDirectoryView.vala:2066
 msgid "Deselect All"
-msgstr ""
+msgstr "Ապաընտրել բոլորը"
 
 #: src/View/AbstractDirectoryView.vala:2077
 msgid "Cut"
-msgstr ""
+msgstr "Կտրել"
 
 #. TRANSLATORS Verb to indicate action of menuitem will be to duplicate a file.
 #: src/View/AbstractDirectoryView.vala:2085
 msgid "Copy"
-msgstr ""
+msgstr "Պատճենել"
 
 #: src/View/AbstractDirectoryView.vala:2092
 msgid "Move to Trash"
-msgstr ""
+msgstr "Տեղափոխել աղբարկղ"
 
 #: src/View/AbstractDirectoryView.vala:2097
 msgid "Delete Permanently"
-msgstr ""
+msgstr "Ջնջել ընդմիշտ"
 
 #: src/View/AbstractDirectoryView.vala:2104
 msgid "Restore from Trash"
-msgstr ""
+msgstr "Վերականգնել աղբարկղից"
 
 #: src/View/AbstractDirectoryView.vala:2127
 msgid "Open Parent Folder"
-msgstr ""
+msgstr "Բացել վերադաս պանակը"
 
 #: src/View/AbstractDirectoryView.vala:2130
 msgid "Remove from History"
-msgstr ""
+msgstr "Հեռացնել պատմությունից"
 
 #: src/View/AbstractDirectoryView.vala:2156
 msgid "Rename…"
-msgstr ""
+msgstr "Վերանվանել…"
 
 #: src/View/AbstractDirectoryView.vala:2163
 msgid "Copy as Link"
-msgstr ""
+msgstr "Պատճենել որպես հղում"
 
 #: src/View/AbstractDirectoryView.vala:2186
 #: src/View/AbstractDirectoryView.vala:2268
 msgid "Paste Link into Folder"
-msgstr ""
+msgstr "Տեղադրել հղումը պանակի մեջ"
 
 #: src/View/AbstractDirectoryView.vala:2191
 #: src/View/AbstractDirectoryView.vala:2245
 msgid "Paste into Folder"
-msgstr ""
+msgstr "Տեղադրել պանակի մեջ"
 
 #: src/View/AbstractDirectoryView.vala:2201
 #: src/View/AbstractDirectoryView.vala:2273
 msgid "Paste"
-msgstr ""
+msgstr "Տեղադրել"
 
 #: src/View/AbstractDirectoryView.vala:2314
 msgid "Set as Wallpaper"
-msgstr ""
+msgstr "Սահմանել որպես ետնանկար"
 
 #: src/View/AbstractDirectoryView.vala:2347 src/View/ListView.vala:28
 msgid "Type"
@@ -2061,247 +2091,246 @@ msgstr "Տեսակ"
 
 #: src/View/AbstractDirectoryView.vala:2357
 msgid "Reversed Order"
-msgstr ""
+msgstr "Հակառակ կարգով"
 
 #: src/View/AbstractDirectoryView.vala:2362
 msgid "Folders Before Files"
-msgstr ""
+msgstr "Պանակները ֆայլերից առաջ"
 
 #: src/View/AbstractDirectoryView.vala:2382
 msgid "Sort by"
-msgstr ""
+msgstr "Դասավորել ըստ"
 
 #: src/View/AbstractDirectoryView.vala:2391
-#, fuzzy
 msgid "Folder"
-msgstr "Թղթապանակ"
+msgstr "Պանակ"
 
 #: src/View/AbstractDirectoryView.vala:2397
 msgid "Empty File"
-msgstr ""
+msgstr "Դատարկ ֆայլ"
 
 #: src/View/AbstractDirectoryView.vala:2411
 msgid "Template"
-msgstr ""
+msgstr "Ձևանմուշ"
 
 #: src/View/AbstractDirectoryView.vala:2413
 msgid "…too many templates"
-msgstr ""
+msgstr "…չափազանց շատ ձևանմուշներ"
 
 #: src/View/AbstractDirectoryView.vala:2419
 msgid "New"
-msgstr ""
+msgstr "Նոր"
 
 #: src/View/AbstractDirectoryView.vala:2713
 #, c-format
 msgid "Untitled %s"
-msgstr ""
+msgstr "Անանուն %s"
 
 #: src/View/AbstractDirectoryView.vala:3002
 #: src/View/AbstractDirectoryView.vala:3208
 msgid "Cannot remove files from here"
-msgstr ""
+msgstr "Այստեղից հնարավոր չէ հեռացնել ֆայլերը"
 
 #: src/View/AbstractDirectoryView.vala:3003
 #: src/View/AbstractDirectoryView.vala:3181
 #: src/View/AbstractDirectoryView.vala:3192
 #: src/View/AbstractDirectoryView.vala:3209
 msgid "You do not have permission to change this location"
-msgstr ""
+msgstr "Այս վայրը փոփոխելու թույլտվություն չունեք"
 
 #: src/View/AbstractDirectoryView.vala:3149
 msgid "Cannot copy files that are in the trash"
-msgstr ""
+msgstr "Հնարավոր չէ պատճենել աղբարկղում գտնվող ֆայլերը"
 
 #: src/View/AbstractDirectoryView.vala:3150
 msgid "Cutting the selection instead"
-msgstr ""
+msgstr "Փոխարենն ընտրվածը կտրվում է"
 
 #: src/View/AbstractDirectoryView.vala:3180
 #: src/View/AbstractDirectoryView.vala:3191
 msgid "Cannot paste files here"
-msgstr ""
+msgstr "Հնարավոր չէ այստեղ տեղադրել ֆայլերը"
 
 #: src/View/DetailsColumn.vala:118
 msgid "Name:"
-msgstr ""
+msgstr "Անունը՝"
 
 #: src/View/DetailsColumn.vala:217
 msgid "Properties…"
-msgstr ""
+msgstr "Հատկություններ…"
 
 #: src/View/DirectoryNotFound.vala:27 src/View/ViewContainer.vala:377
 msgid "This Folder Does Not Exist"
-msgstr ""
+msgstr "Այս պանակը գոյություն չունի"
 
 #: src/View/DirectoryNotFound.vala:28
 #, c-format
 msgid "The folder \"%s\" can't be found."
-msgstr ""
+msgstr "«%s» պանակը չի գտնվել։"
 
 #: src/View/DirectoryNotFound.vala:30
 msgid "Create"
-msgstr ""
+msgstr "Ստեղծել"
 
 #: src/View/DirectoryNotFound.vala:30
 #, c-format
 msgid "Create the folder \"%s\""
-msgstr ""
+msgstr "Ստեղծել «%s» պանակը"
 
 #: src/View/DirectoryNotFound.vala:45
 msgid "Failed to create the folder"
-msgstr ""
+msgstr "Չհաջողվեց ստեղծել պանակը"
 
 #: src/View/ListView.vala:26
 msgid "Filename"
-msgstr "Ֆայլի անվանումը"
+msgstr "Ֆայլի անուն"
 
 #: src/View/ListView.vala:29
 msgid "Modified"
-msgstr ""
+msgstr "Փոփոխված"
 
 #: src/View/PrivacyModeOn.vala:28
 msgid "Privacy mode is on"
-msgstr ""
+msgstr "Գաղտնիության ռեժիմը միացված է"
 
 #: src/View/PrivacyModeOn.vala:28
 msgid "No recent files are remembered"
-msgstr ""
+msgstr "Վերջին ֆայլերը չեն հիշվում"
 
 #: src/View/PrivacyModeOn.vala:30
 msgid "Change security settings"
-msgstr ""
+msgstr "Փոխել անվտանգության կարգավորումները"
 
 #: src/View/PrivacyModeOn.vala:31
 msgid "Open the system security and privacy settings app"
-msgstr ""
+msgstr "Բացել համակարգի անվտանգության և գաղտնիության կարգավորումների հավելվածը"
 
 #: src/View/Slot.vala:31
 msgid "This Folder does not contain any files"
-msgstr ""
+msgstr "Այս պանակը ֆայլեր չի պարունակում"
 
 #: src/View/Slot.vala:32
 msgid "Trash does not contain any files"
-msgstr ""
+msgstr "Աղբարկղը ֆայլեր չի պարունակում"
 
 #: src/View/Slot.vala:33
 msgid "There Are No Recent Files"
-msgstr ""
+msgstr "Վերջին ֆայլեր չկան"
 
 #: src/View/Slot.vala:34
 msgid "Access Denied"
-msgstr ""
+msgstr "Մուտքը մերժված է"
 
 #: src/View/ViewContainer.vala:356 src/View/Sidebar/BookmarkListBox.vala:131
 msgid "Home"
-msgstr ""
+msgstr "Անձնական պանակ"
 
 #: src/View/ViewContainer.vala:378
 msgid "You cannot create a folder here."
-msgstr ""
+msgstr "Դուք չեք կարող այստեղ պանակ ստեղծել։"
 
 #: src/View/ViewContainer.vala:383
 msgid "The network is unavailable"
-msgstr ""
+msgstr "Ցանցը հասանելի չէ"
 
 #: src/View/ViewContainer.vala:385
 msgid "A working network is needed to reach this folder"
-msgstr ""
+msgstr "Այս պանակը բացելու համար անհրաժեշտ է գործող ցանց"
 
 #: src/View/ViewContainer.vala:391
 msgid "This Folder Does Not Belong to You"
-msgstr ""
+msgstr "Այս պանակը Ձեզ չի պատկանում"
 
 #: src/View/ViewContainer.vala:392
 msgid "You don't have permission to view this folder."
-msgstr ""
+msgstr "Դուք այս պանակը դիտելու թույլտվություն չունեք։"
 
 #: src/View/ViewContainer.vala:396
 msgid "Unable to Mount Folder"
-msgstr ""
+msgstr "Չհաջողվեց միացնել պանակը"
 
 #: src/View/ViewContainer.vala:398
 msgid "Could not connect to the server for this folder."
-msgstr ""
+msgstr "Չհաջողվեց միանալ այս պանակի սերվերին։"
 
 #: src/View/ViewContainer.vala:404
 msgid "Unable to Display Folder Contents"
-msgstr ""
+msgstr "Չհաջողվեց ցուցադրել պանակի բովանդակությունը"
 
 #: src/View/ViewContainer.vala:406
 msgid "The operation timed out."
-msgstr ""
+msgstr "Գործողության սպասման ժամանակը սպառվեց։"
 
 #: src/View/ViewContainer.vala:412
 msgid "Unable to Show Folder"
-msgstr ""
+msgstr "Չհաջողվեց ցուցադրել պանակը"
 
 #: src/View/ViewContainer.vala:414
 msgid "The server for this folder could not be located."
-msgstr ""
+msgstr "Այս պանակի սերվերը չհաջողվեց գտնել։"
 
 #: src/View/Window.vala:227
 msgid "Menu"
-msgstr ""
+msgstr "Ցանկ"
 
 #: src/View/Window.vala:257
 msgid "Closed Tabs"
-msgstr ""
+msgstr "Փակված ներդիրներ"
 
 #: src/View/Window.vala:454 src/View/Widgets/BreadcrumbsEntry.vala:410
 msgid "Open in New Window"
-msgstr ""
+msgstr "Բացել նոր պատուհանում"
 
 #: src/View/Window.vala:455
 msgid "Duplicate Tab"
-msgstr ""
+msgstr "Կրկնօրինակել ներդիրը"
 
 #. TRANSLATORS: For RTL this should be "to the left"
 #: src/View/Window.vala:459
 msgid "Close Tabs to the Right"
-msgstr ""
+msgstr "Փակել աջ կողմի ներդիրները"
 
 #: src/View/Window.vala:460
 msgid "Close Other Tabs"
-msgstr ""
+msgstr "Փակել մյուս ներդիրները"
 
 #: src/View/Window.vala:461
 msgid "Close Tab"
-msgstr ""
+msgstr "Փակել ներդիրը"
 
 #: src/View/Window.vala:741 src/View/Window.vala:751
 msgid "(as Administrator)"
-msgstr ""
+msgstr "(որպես ադմինիստրատոր)"
 
 #: src/View/Sidebar/AbstractMountableRow.vala:113
 #: src/View/Sidebar/AbstractMountableRow.vala:196
 #, c-format
 msgid "Eject '%s'"
-msgstr ""
+msgstr "Դուրս հանել «%s»-ը"
 
 #: src/View/Sidebar/AbstractMountableRow.vala:113
 #: src/View/Sidebar/AbstractMountableRow.vala:196
 #, c-format
 msgid "Unmount '%s'"
-msgstr ""
+msgstr "Անջատել «%s»-ը"
 
 #: src/View/Sidebar/AbstractMountableRow.vala:266
 msgid "Permanently Delete Trash on this Mount"
-msgstr ""
+msgstr "Ընդմիշտ ջնջել այս կրիչի աղբարկղը"
 
 #: src/View/Sidebar/AbstractMountableRow.vala:270
 msgid "_Unmount"
-msgstr ""
+msgstr "_Անջատել"
 
 #: src/View/Sidebar/AbstractMountableRow.vala:331
 #, c-format
 msgid "%s free"
-msgstr ""
+msgstr "%s ազատ"
 
 #: src/View/Sidebar/AbstractMountableRow.vala:332
 #, c-format
 msgid "%s used of %s"
-msgstr ""
+msgstr "Օգտագործված է %s՝ %s-ից"
 
 #: src/View/Sidebar/AbstractMountableRow.vala:362
 #: src/View/Sidebar/NetworkRow.vala:50 src/View/Sidebar/VolumeRow.vala:80
@@ -2309,272 +2338,276 @@ msgstr ""
 #: src/View/Widgets/SearchResults.vala:63
 #, c-format
 msgid "%s (%s)"
-msgstr ""
+msgstr "%s (%s)"
 
 #: src/View/Sidebar/AbstractMountableRow.vala:362
 msgid "Not mounted"
-msgstr ""
+msgstr "Միացված չէ"
 
 #: src/View/Sidebar/BookmarkListBox.vala:139
 msgid "View the home folder"
-msgstr ""
+msgstr "Դիտել անձնական պանակը"
 
 #: src/View/Sidebar/BookmarkListBox.vala:156
 msgid "View the list of recently used files"
-msgstr ""
+msgstr "Դիտել վերջերս օգտագործված ֆայլերի ցանկը"
 
 #: src/View/Sidebar/BookmarkListBox.vala:181
 msgid "Open the Trash"
-msgstr ""
+msgstr "Բացել աղբարկղը"
 
 #: src/View/Sidebar/BookmarkRow.vala:309
 msgid "Open in New _Tab"
-msgstr ""
+msgstr "Բացել նոր _ներդիրում"
 
 #: src/View/Sidebar/BookmarkRow.vala:310
 msgid "Open in New _Window"
-msgstr ""
+msgstr "Բացել նոր _պատուհանում"
 
 #: src/View/Sidebar/BookmarkRow.vala:334
 msgid "Remove"
-msgstr ""
+msgstr "Հեռացնել"
 
 #: src/View/Sidebar/BookmarkRow.vala:352
 msgid "Permanently Delete All Trash"
-msgstr ""
+msgstr "Ընդմիշտ ջնջել ամբողջ աղբարկղը"
 
 #: src/View/Sidebar/BookmarkRow.vala:352
 msgid "Permanently Delete Trash"
-msgstr ""
+msgstr "Ընդմիշտ ջնջել աղբարկղը"
 
 #: src/View/Sidebar/DeviceListBox.vala:158
 msgid "View the root of the local filesystem"
-msgstr ""
+msgstr "Դիտել տեղային ֆայլային համակարգի արմատը"
 
 #: src/View/Sidebar/DriveRow.vala:70
 #, c-format
 msgid "%s contains no accessible data."
-msgstr ""
+msgstr "%s-ը հասանելի տվյալներ չի պարունակում։"
 
 #: src/View/Sidebar/DriveRow.vala:71
 msgid ""
 "To use this drive you may need to replug it, or insert media or format it."
 msgstr ""
+"Այս կրիչն օգտագործելու համար գուցե անհրաժեշտ լինի այն կրկին միացնել, մեդիա "
+"տեղադրել կամ ձևաչափել։"
 
 #: src/View/Sidebar/DriveRow.vala:102
 msgid "Unformatted or no media"
-msgstr ""
+msgstr "Ձևաչափված չէ կամ մեդիա չկա"
 
 #: src/View/Sidebar/DriveRow.vala:128 src/View/Sidebar/VolumeRow.vala:188
 msgid "Safely Remove"
-msgstr ""
+msgstr "Անվտանգ հեռացնել"
 
 #: src/View/Sidebar/NetworkListBox.vala:130
 msgid "Entire Network"
-msgstr ""
+msgstr "Ամբողջ ցանցը"
 
 #: src/View/Sidebar/NetworkListBox.vala:140
 msgid "Browse the contents of the network"
-msgstr ""
+msgstr "Դիտել ցանցի բովանդակությունը"
 
 #: src/View/Sidebar/SidebarWindow.vala:36
 #: src/View/Widgets/SearchResults.vala:300
 msgid "Bookmarks"
-msgstr ""
+msgstr "Էջանիշներ"
 
 #: src/View/Sidebar/SidebarWindow.vala:37
 msgid "Common places plus saved folders and files"
-msgstr ""
+msgstr "Հաճախ օգտագործվող վայրեր, ինչպես նաև պահված պանակներ և ֆայլեր"
 
 #. TRANSLATORS: Generic term for collection of storage devices, mount points, etc.
 #: src/View/Sidebar/SidebarWindow.vala:45
 msgid "Storage"
-msgstr ""
+msgstr "Պահոց"
 
 #: src/View/Sidebar/SidebarWindow.vala:46
 msgid "Internal and connected storage devices"
-msgstr ""
+msgstr "Ներքին և միացված պահոցի սարքեր"
 
 #: src/View/Sidebar/SidebarWindow.vala:54
 msgid "Devices and places available via a network"
-msgstr ""
+msgstr "Ցանցով հասանելի սարքեր և վայրեր"
 
 #: src/View/Sidebar/SidebarWindow.vala:79
 msgid "Connect Server…"
-msgstr ""
+msgstr "Միանալ սերվերին…"
 
 #: src/View/Sidebar/VolumeRow.vala:181
 msgid "Mount"
-msgstr ""
+msgstr "Միացնել"
 
 #: src/View/Sidebar/VolumeRow.vala:191
 msgid "Eject Media"
-msgstr ""
+msgstr "Դուրս հանել կրիչը"
 
 #: src/View/Sidebar/VolumelessMountRow.vala:42
 msgid "Bind mount"
-msgstr ""
+msgstr "Կապակցված միացում"
 
 #: src/View/Widgets/AppMenu.vala:35
 msgid "Zoom Out"
-msgstr ""
+msgstr "Փոքրացնել"
 
 #: src/View/Widgets/AppMenu.vala:44
 msgid "Zoom 1:1"
-msgstr ""
+msgstr "Մասշտաբ 1:1"
 
 #: src/View/Widgets/AppMenu.vala:53
 msgid "Zoom In"
-msgstr ""
+msgstr "Խոշորացնել"
 
 #: src/View/Widgets/AppMenu.vala:91
 msgid "Double-click to Navigate"
-msgstr ""
+msgstr "Կրկնակի սեղմեք՝ անցնելու համար"
 
 #: src/View/Widgets/AppMenu.vala:92
 msgid "Double-click on a folder opens it, single-click selects it"
-msgstr ""
+msgstr "Պանակի վրա կրկնակի սեղմելիս այն բացվում է, մեկ սեղմելիս՝ ընտրվում"
 
 #: src/View/Widgets/AppMenu.vala:96
 msgid "Sort Folders before Files"
-msgstr ""
+msgstr "Պանակները դասավորել ֆայլերից առաջ"
 
 #: src/View/Widgets/AppMenu.vala:100
 msgid "Restore Tabs from Last Time"
-msgstr ""
+msgstr "Վերականգնել նախորդ անգամվա ներդիրները"
 
 #: src/View/Widgets/AppMenu.vala:104
 msgid "Show in View"
-msgstr ""
+msgstr "Ցուցադրել տեսքում"
 
 #: src/View/Widgets/AppMenu.vala:111
 msgid "Hidden Files"
-msgstr ""
+msgstr "Թաքնված ֆայլեր"
 
 #: src/View/Widgets/AppMenu.vala:115
 msgid "Local Thumbnails"
-msgstr ""
+msgstr "Տեղային մանրապատկերներ"
 
 #: src/View/Widgets/AppMenu.vala:120
 msgid "Remote Thumbnails"
-msgstr ""
+msgstr "Հեռակա մանրապատկերներ"
 
 #: src/View/Widgets/AppMenu.vala:125
 msgid "File Preview (Column View)"
-msgstr ""
+msgstr "Ֆայլի նախադիտում (սյունակների տեսք)"
 
 #. TRANSLATORS The format of the date (possibly with time) shown in the Modified column of the file view
 #: src/View/Widgets/AppMenu.vala:131
 msgid "Date & Time Format"
-msgstr ""
+msgstr "Ամսաթվի և ժամի ձևաչափ"
 
 #: src/View/Widgets/AppMenu.vala:229
 msgid "No operation to undo"
-msgstr ""
+msgstr "Հետարկելու գործողություն չկա"
 
 #: src/View/Widgets/AppMenu.vala:236
 msgid "No operation to redo"
-msgstr ""
+msgstr "Կրկնելու գործողություն չկա"
 
 #: src/View/Widgets/BreadcrumbsEntry.vala:141
 #: src/View/Widgets/LocationBar.vala:216
 msgid "Search or Type Path"
-msgstr ""
+msgstr "Որոնեք կամ մուտքագրեք ուղին"
 
 #: src/View/Widgets/BreadcrumbsEntry.vala:403
 msgid "Open in New Tab"
-msgstr ""
+msgstr "Բացել նոր ներդիրում"
 
 #: src/View/Widgets/BreadcrumbsEntry.vala:453
 msgid "Open in Other Application…"
-msgstr ""
+msgstr "Բացել այլ հավելվածով…"
 
 #: src/View/Widgets/LocationBar.vala:74
 msgid ""
 "Caution. Administrative rights will be granted after successful "
 "authentication"
 msgstr ""
+"Զգուշացում՝ հաջող նույնականացումից հետո կտրամադրվեն ադմինիստրատորի "
+"իրավունքներ"
 
 #: src/View/Widgets/LocationBar.vala:212
 msgid "Reload this folder"
-msgstr ""
+msgstr "Վերաբեռնել այս պանակը"
 
 #: src/View/Widgets/LocationBar.vala:225
 msgid "Searching…"
-msgstr ""
+msgstr "Որոնում…"
 
 #. TRANSLATORS arguments are in order: filename, formatted filetype, formatted filesize
 #.  filetype is formatted by GLib.ContentType.get_description ()
 #: src/View/Widgets/OverlayBar.vala:157
 #, c-format
 msgid "%s - %s (%s)"
-msgstr ""
+msgstr "%s - %s (%s)"
 
 #. TRANSLATORS arguments are in order: filename, formatted filetype
 #.  filetype is formatted by GLib.ContentType.get_description ()
 #: src/View/Widgets/OverlayBar.vala:172
 #, c-format
 msgid "%s - %s"
-msgstr ""
+msgstr "%s - %s"
 
 #: src/View/Widgets/OverlayBar.vala:181
 #, c-format
 msgid "%u file selected (%s)"
 msgid_plural "%u files selected (%s)"
-msgstr[0] ""
+msgstr[0] "Ընտրված է %u ֆայլ (%s)"
 
 #: src/View/Widgets/OverlayBar.vala:186
 #, c-format
 msgid "%u folder selected"
 msgid_plural "%u folders selected"
-msgstr[0] ""
+msgstr[0] "Ընտրված է %u պանակ"
 
 #: src/View/Widgets/OverlayBar.vala:190
 #, c-format
 msgid "%s and %s selected"
-msgstr ""
+msgstr "Ընտրված են %s և %s"
 
 #. TRANSLATORS: 'size' refers to the disk space used by the selected folder
 #: src/View/Widgets/OverlayBar.vala:242
 msgid "unknown size"
-msgstr ""
+msgstr "անհայտ չափ"
 
 #. TRANSLATORS: %s will be substituted by the approximate disk space used by the selected folder
 #. The diskspace is formatted with GLib.format_size
 #: src/View/Widgets/OverlayBar.vala:247
 #, c-format
 msgid "more than %s used"
-msgstr ""
+msgstr "օգտագործված է ավելի քան %s"
 
 #. TRANSLATORS: %s will be substituted by the disk space used by the selected folder
 #. The diskspace is formatted with GLib.format_size
 #: src/View/Widgets/OverlayBar.vala:251
 #, c-format
 msgid "%s used"
-msgstr ""
+msgstr "օգտագործված է %s"
 
 #: src/View/Widgets/OverlayBar.vala:260
 #, c-format
 msgid "%s - %s (%s, %s, %s) - %s"
-msgstr ""
+msgstr "%s - %s (%s, %s, %s) - %s"
 
 #: src/View/Widgets/OverlayBar.vala:263
 #, c-format
 msgid "%u accessible sub-folder"
 msgid_plural "%u accessible sub-folders"
-msgstr[0] ""
+msgstr[0] "%u հասանելի ենթապանակ"
 
 #: src/View/Widgets/OverlayBar.vala:264
 #, c-format
 msgid "%u accessible file"
 msgid_plural "%u accessible files"
-msgstr[0] ""
+msgstr[0] "%u հասանելի ֆայլ"
 
 #: src/View/Widgets/OverlayBar.vala:265
 #, c-format
 msgid "%u inaccessible file"
 msgid_plural "%u inaccessible files"
-msgstr[0] ""
+msgstr[0] "%u անհասանելի ֆայլ"
 
 #. TRANSLATORS arguments are in order: filename, filetype, subfolder count, file count, diskspace
 #.  The file and folder counts are in the form "<number> files" translated with ngettext
@@ -2583,13 +2616,13 @@ msgstr[0] ""
 #: src/View/Widgets/OverlayBar.vala:273
 #, c-format
 msgid "%s - %s (%s, %s) - %s"
-msgstr ""
+msgstr "%s - %s (%s, %s) - %s"
 
 #: src/View/Widgets/OverlayBar.vala:276
 #, c-format
 msgid "%u sub-folder"
 msgid_plural "%u sub-folders"
-msgstr[0] ""
+msgstr[0] "%u ենթապանակ"
 
 #. TRANSLATORS arguments are in order: format string, formatted filesize, width, height (of an image file)
 #.  format is from GLib.ContentType.get_description ()
@@ -2597,35 +2630,35 @@ msgstr[0] ""
 #: src/View/Widgets/OverlayBar.vala:362
 #, c-format
 msgid "%s (%s — %i × %i)"
-msgstr ""
+msgstr "%s (%s — %i × %i)"
 
 #: src/View/Widgets/PermissionButton.vala:53
 msgid "Read"
-msgstr ""
+msgstr "Կարդալ"
 
 #: src/View/Widgets/PermissionButton.vala:61
 msgid "Write"
-msgstr ""
+msgstr "Գրել"
 
 #: src/View/Widgets/PermissionButton.vala:69
 msgid "Execute"
-msgstr ""
+msgstr "Կատարել"
 
 #: src/View/Widgets/SearchResults.vala:76
 msgid "More Results …"
-msgstr ""
+msgstr "Ավելի շատ արդյունքներ …"
 
 #: src/View/Widgets/SearchResults.vala:292
 msgid "In This Folder"
-msgstr ""
+msgstr "Այս պանակում"
 
 #: src/View/Widgets/SearchResults.vala:296
 msgid "Below This Folder"
-msgstr ""
+msgstr "Ենթապանակներում"
 
 #: src/View/Widgets/SearchResults.vala:305
 msgid "Recently Used"
-msgstr ""
+msgstr "Վերջերս օգտագործված"
 
 #, fuzzy
 #~ msgctxt "bulk-rename"
