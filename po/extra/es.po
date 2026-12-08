@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pantheon-files\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-26 17:12+0000\n"
+"POT-Creation-Date: 2026-12-08 21:20+0000\n"
 "PO-Revision-Date: 2026-10-20 21:03+0000\n"
 "Last-Translator: Italo Felipe Capasso Ballesteros <italo@gp-mail.com>\n"
 "Language-Team: Spanish <https://l10n.elementaryos.org/projects/files/extra/"
@@ -76,13 +76,37 @@ msgstr ""
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/files.metainfo.xml.in.in:67 data/files.metainfo.xml.in.in:85
-#: data/files.metainfo.xml.in.in:122 data/files.metainfo.xml.in.in:142
-#: data/files.metainfo.xml.in.in:344
+#: data/files.metainfo.xml.in.in:67 data/files.metainfo.xml.in.in:86
+#: data/files.metainfo.xml.in.in:104 data/files.metainfo.xml.in.in:127
+#: data/files.metainfo.xml.in.in:140 data/files.metainfo.xml.in.in:160
+#: data/files.metainfo.xml.in.in:180 data/files.metainfo.xml.in.in:198
+#: data/files.metainfo.xml.in.in:213 data/files.metainfo.xml.in.in:224
+#: data/files.metainfo.xml.in.in:236 data/files.metainfo.xml.in.in:251
+#: data/files.metainfo.xml.in.in:267 data/files.metainfo.xml.in.in:289
+#: data/files.metainfo.xml.in.in:307 data/files.metainfo.xml.in.in:330
+#: data/files.metainfo.xml.in.in:342 data/files.metainfo.xml.in.in:362
+msgid "Minor updates:"
+msgstr "Actualizaciones menores:"
+
+#: data/files.metainfo.xml.in.in:69 data/files.metainfo.xml.in.in:88
+#: data/files.metainfo.xml.in.in:110 data/files.metainfo.xml.in.in:130
+#: data/files.metainfo.xml.in.in:143 data/files.metainfo.xml.in.in:166
+#: data/files.metainfo.xml.in.in:185 data/files.metainfo.xml.in.in:201
+#: data/files.metainfo.xml.in.in:215 data/files.metainfo.xml.in.in:226
+#: data/files.metainfo.xml.in.in:239 data/files.metainfo.xml.in.in:253
+#: data/files.metainfo.xml.in.in:271 data/files.metainfo.xml.in.in:293
+#: data/files.metainfo.xml.in.in:315 data/files.metainfo.xml.in.in:332
+#: data/files.metainfo.xml.in.in:344 data/files.metainfo.xml.in.in:364
+msgid "Updated translations"
+msgstr "Traducciones actualizadas"
+
+#: data/files.metainfo.xml.in.in:81 data/files.metainfo.xml.in.in:99
+#: data/files.metainfo.xml.in.in:136 data/files.metainfo.xml.in.in:156
+#: data/files.metainfo.xml.in.in:358
 msgid "Improvements:"
 msgstr "Mejoras:"
 
-#: data/files.metainfo.xml.in.in:69
+#: data/files.metainfo.xml.in.in:83
 msgid ""
 "Displays an informative dialog on attempting to unmount a device still in "
 "use instead of crashing"
@@ -90,7 +114,7 @@ msgstr ""
 "Si al tratar de desmontar un dispositivo el sistema falla, se muestra un "
 "dialogo informativo en vez de provocar una falla grave"
 
-#: data/files.metainfo.xml.in.in:70
+#: data/files.metainfo.xml.in.in:84
 msgid ""
 "Shows a realistic progress rate when copy or moving data to a slow device "
 "instead of cache speed"
@@ -98,31 +122,7 @@ msgstr ""
 "Ahora se muestra una barra de progreso más realista cuando se copia o mueven "
 "data a un dispositivo lento (en vez de mostrar la velocidad del caché)"
 
-#: data/files.metainfo.xml.in.in:72 data/files.metainfo.xml.in.in:90
-#: data/files.metainfo.xml.in.in:113 data/files.metainfo.xml.in.in:126
-#: data/files.metainfo.xml.in.in:146 data/files.metainfo.xml.in.in:166
-#: data/files.metainfo.xml.in.in:184 data/files.metainfo.xml.in.in:199
-#: data/files.metainfo.xml.in.in:210 data/files.metainfo.xml.in.in:222
-#: data/files.metainfo.xml.in.in:237 data/files.metainfo.xml.in.in:253
-#: data/files.metainfo.xml.in.in:275 data/files.metainfo.xml.in.in:293
-#: data/files.metainfo.xml.in.in:316 data/files.metainfo.xml.in.in:328
-#: data/files.metainfo.xml.in.in:348
-msgid "Minor updates:"
-msgstr "Actualizaciones menores:"
-
-#: data/files.metainfo.xml.in.in:74 data/files.metainfo.xml.in.in:96
-#: data/files.metainfo.xml.in.in:116 data/files.metainfo.xml.in.in:129
-#: data/files.metainfo.xml.in.in:152 data/files.metainfo.xml.in.in:171
-#: data/files.metainfo.xml.in.in:187 data/files.metainfo.xml.in.in:201
-#: data/files.metainfo.xml.in.in:212 data/files.metainfo.xml.in.in:225
-#: data/files.metainfo.xml.in.in:239 data/files.metainfo.xml.in.in:257
-#: data/files.metainfo.xml.in.in:279 data/files.metainfo.xml.in.in:301
-#: data/files.metainfo.xml.in.in:318 data/files.metainfo.xml.in.in:330
-#: data/files.metainfo.xml.in.in:350
-msgid "Updated translations"
-msgstr "Traducciones actualizadas"
-
-#: data/files.metainfo.xml.in.in:87
+#: data/files.metainfo.xml.in.in:101
 msgid ""
 "The presence of undisplayed hidden files is indicated when there are no "
 "visible files"
@@ -130,7 +130,7 @@ msgstr ""
 "Ahora se indica la presencia de archivos ocultos cuando no aparece ningún "
 "archivo visible"
 
-#: data/files.metainfo.xml.in.in:88
+#: data/files.metainfo.xml.in.in:102
 msgid ""
 "Undisplayed hidden files can temporarily be shown in an otherwise empty "
 "folder"
@@ -138,21 +138,21 @@ msgstr ""
 "Archivos ocultos no desplegados pueden verse temporalmente en una carpeta "
 "vacía"
 
-#: data/files.metainfo.xml.in.in:92
+#: data/files.metainfo.xml.in.in:106
 msgid ""
 "The existing shortcut to focus the sidebar is changed to Ctrl + Alt + Left"
 msgstr ""
 "El atajo existente para seleccionar la barra lateral se cambió a Ctrl + Alt "
 "+ Izquierda"
 
-#: data/files.metainfo.xml.in.in:93
+#: data/files.metainfo.xml.in.in:107
 msgid ""
 "A corresponding shortcut to focus the document is added: Ctrl + Alt + Right"
 msgstr ""
 "Se agregó un atajo correspondiente para seleccionar documentos: Ctrl + Alt + "
 "Derecha"
 
-#: data/files.metainfo.xml.in.in:94
+#: data/files.metainfo.xml.in.in:108
 msgid ""
 "Shortcuts involving Left or Right arrow keys now change according whether "
 "the locale is RTL or LTR"
@@ -161,75 +161,75 @@ msgstr ""
 "correspondientemente si la localización es de tipo RTL (derecha a izquierda) "
 "o tipo LTR (izquierda a derecha)"
 
-#: data/files.metainfo.xml.in.in:95
+#: data/files.metainfo.xml.in.in:109
 msgid "Allow horizontal scrolling in ListView to ensure all columns visible"
 msgstr ""
 "Ahora se permite el desplazamiento horizontal en «ListView» (vista de lista) "
 "para asegurarse de que todas las columnas sean visibles"
 
-#: data/files.metainfo.xml.in.in:115
+#: data/files.metainfo.xml.in.in:129
 msgid "Fixed a regression causing a crash if there are too many templates"
 msgstr ""
 "Se corrigió una regresión que causaba una falla grave si se tenían "
 "demasiadas plantillas"
 
-#: data/files.metainfo.xml.in.in:124
+#: data/files.metainfo.xml.in.in:138
 msgid "An option to show a preview pane in Column view is introduced"
 msgstr ""
 "Se ha introducido una opción para mostrar un panel de vista previa en la "
 "vista de columna"
 
-#: data/files.metainfo.xml.in.in:128
+#: data/files.metainfo.xml.in.in:142
 msgid ""
 "The list of search results now shows matches in the current folder first"
 msgstr ""
 "La lista de los resultados de una búsqueda ahora muestra coincidencias en la "
 "carpeta actual"
 
-#: data/files.metainfo.xml.in.in:144
+#: data/files.metainfo.xml.in.in:158
 msgid "A compact date format is introduced"
 msgstr "Se ha introducido un formato de fecha compacto"
 
-#: data/files.metainfo.xml.in.in:148
+#: data/files.metainfo.xml.in.in:162
 msgid "The file conflict dialog now shows a missing icon"
 msgstr "El diálogo de conflictos de archivo ahora muestra un icono faltante"
 
-#: data/files.metainfo.xml.in.in:149
+#: data/files.metainfo.xml.in.in:163
 msgid "Flickering of the pathbar with some navigation methods is fixed"
 msgstr ""
 "Se ha corregido el parpadeo de la barra de la ruta que ocurría con algunos "
 "métodos de navegación"
 
-#: data/files.metainfo.xml.in.in:150
+#: data/files.metainfo.xml.in.in:164
 msgid "The option to set a default app for folders is no longer offered"
 msgstr "Ya no se ofrece una aplicación por defecto para el manejo de carpetas"
 
-#: data/files.metainfo.xml.in.in:151
+#: data/files.metainfo.xml.in.in:165
 msgid "The scrollbar no longer overlays the modification date in List view"
 msgstr ""
 "La barra de desplazamiento ya no se superpone a las fechas de modificación "
 "en la vista de lista"
 
-#: data/files.metainfo.xml.in.in:168
+#: data/files.metainfo.xml.in.in:182
 msgid "Navigation within the Trash folder now works properly"
 msgstr ""
 "La navegación dentro de la carpeta de la papelera ahora funciona "
 "correctamente"
 
-#: data/files.metainfo.xml.in.in:169
+#: data/files.metainfo.xml.in.in:183
 msgid "The view now refreshes properly after permanent deletion of a folder"
 msgstr ""
 "La vista ahora se refresca apropiadamente al borrar una carpeta de manera "
 "permanente"
 
-#: data/files.metainfo.xml.in.in:170
+#: data/files.metainfo.xml.in.in:184
 msgid ""
 "The number of template items displayed in the context menu is now limited"
 msgstr ""
 "El número de items de plantilla desplegados en el menú contextual está ahora "
 "limitado"
 
-#: data/files.metainfo.xml.in.in:186
+#: data/files.metainfo.xml.in.in:200
 msgid ""
 "The Properties Window now shows the exact date and time the file was last "
 "modified"
@@ -237,61 +237,61 @@ msgstr ""
 "La ventana de propiedades ahora muestra la fecha y hora exactas de la última "
 "modificación de un archivo"
 
-#: data/files.metainfo.xml.in.in:224
+#: data/files.metainfo.xml.in.in:238
 msgid "Further preparation for porting to Gtk4"
 msgstr "Se realizaron preparaciones para portar a Gtk4"
 
-#: data/files.metainfo.xml.in.in:255
+#: data/files.metainfo.xml.in.in:269
 msgid "Redesign file permissions view"
 msgstr "Se rediseñó la vista de permisos de archivos"
 
-#: data/files.metainfo.xml.in.in:256
+#: data/files.metainfo.xml.in.in:270
 msgid "Focus sidebar by pressing Ctrl + Left"
 msgstr ""
 "Ahora se puede enfocar la barra lateral presionando Ctrl + Flecha izquierda"
 
-#: data/files.metainfo.xml.in.in:277
+#: data/files.metainfo.xml.in.in:291
 msgid "Restoring tabs from last time is now optional"
 msgstr "Restaurar pestañas desde la última vez es ahora opcional"
 
-#: data/files.metainfo.xml.in.in:278
+#: data/files.metainfo.xml.in.in:292
 msgid "Drag and select can no longer be done with secondary pointer button"
 msgstr "Ya no es posible arrastrar y seleccionar con el botón secundario"
 
-#: data/files.metainfo.xml.in.in:295
+#: data/files.metainfo.xml.in.in:309
 msgid "Discontinue support for dragging bookmark out of sidebar"
 msgstr "Se ha deshabilitado el arrastrar un marcador fuera de la barra lateral"
 
-#: data/files.metainfo.xml.in.in:296
+#: data/files.metainfo.xml.in.in:310
 msgid "Fix unexpected scrolling after renaming a folder"
 msgstr ""
 "Se corrigió un desplazamiento inesperado al cambiar de nombre de una carpeta"
 
-#: data/files.metainfo.xml.in.in:297
+#: data/files.metainfo.xml.in.in:311
 msgid ""
 "Fixes a crash when switching to viewing as grid under rare circumstances"
 msgstr ""
 "Se corrigió un error grave al cambiar a vista de cuadrícula en "
 "circunstancias específicas"
 
-#: data/files.metainfo.xml.in.in:298
+#: data/files.metainfo.xml.in.in:312
 msgid "Ensure the selection persists after refreshing the view"
 msgstr ""
 "Se garantiza que los elementos seleccionados persistan al refrescar la "
 "ventana"
 
-#: data/files.metainfo.xml.in.in:299
+#: data/files.metainfo.xml.in.in:313
 msgid "Fix Files failing to open if trying to restore a disconnected location"
 msgstr ""
 "Se corrigió que Archivos no pudiese ejecutar al tratar de restaurar una "
 "ubicación en una red desconectada"
 
-#: data/files.metainfo.xml.in.in:300
+#: data/files.metainfo.xml.in.in:314
 msgid "Fix the view continuing to show when a location is unmounted"
 msgstr ""
 "Se corrige que la ventana seguía activa cuando una ubicación se desmontaba"
 
-#: data/files.metainfo.xml.in.in:346
+#: data/files.metainfo.xml.in.in:360
 msgid ""
 "New Tab Bar with improved animations, smoother drag-and-drop, and "
 "reorganized tab context menus"
