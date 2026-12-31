@@ -5,7 +5,6 @@ Maintainer: elementary <builds@elementary.io>
 Build-Depends: debhelper-compat (= 13),
                desktop-file-utils,
                gettext,
-               gnome-common,
                libcanberra-dev (>= 0.30),
                libcloudproviders-dev (>= 0.3.0),
                libdbus-glib-1-dev,
