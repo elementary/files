@@ -68,7 +68,6 @@ Description: File manager for the Pantheon desktop (shared library)
   - Compliance with elementary HIG, e.g. lets you restore closed tabs
   - Session persistence - take up where you left!
  .
- .
  This package contains the shared library used by plugins or
  for embedding parts of Pantheon Files into other applications.
 
