@@ -3,8 +3,7 @@ Upstream-Name: pantheon-files
 Source: https://launchpad.net/pantheon-files
 
 Files: *
-Copyright: <years> <put author's name and email here>
-           <years> <likewise for another author>
+Copyright: 2027 elementary <builds@elementary.io>
 License: GPL-3.0+
 
 Files: debian/*
